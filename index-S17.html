@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mayela's Realm of Triforce — Fan Site de The Legend of Zelda en Español</title>
+  <meta name="description" content="Fan site dedicado a The Legend of Zelda en español. Explora guías, personajes, juegos y comunidad de Hyrule. Breath of the Wild, Tears of the Kingdom, Ocarina of Time y más.">
+  <meta name="keywords" content="Zelda, Legend of Zelda, Hyrule, Link, Ganondorf, Breath of the Wild, Tears of the Kingdom, Ocarina of Time, fan site, guías Zelda">
+  <meta name="author" content="Mayela Solorio — EBC Campus Sur S17">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Mayela's Realm of Triforce — Fan Site de Zelda">
+  <meta property="og:description" content="Fan site de The Legend of Zelda en español. Guías, personajes y comunidad de Hyrule.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="CSS/estilos3.css">
+  <link rel="stylesheet" href="CSS/estilos4.css">
+</head>
+<body>
+
+  <!-- LOADING SCREEN -->
+  <div id="loading-screen">
+    <div class="ls-triforce">▲</div>
+    <div class="ls-title">THE LEGEND OF ZELDA</div>
+    <div id="ls-slogan">"It's dangerous to go alone... Take this! ⚔"</div>
+  </div>
+
+  <!-- MUSIC BUTTON -->
+  <button id="music-btn" title="Zelda's Lullaby — activar/pausar música">🎵</button>
+
+  <!-- NAVI -->
+  <div id="navi">🧚</div>
+
+  <!-- TOAST -->
+  <div id="realm-toast">
+    <strong>⚔ Realm</strong><br>
+    <span id="toast-msg">¡Bienvenido!</span>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-md navbar-realm sticky-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="index-S17.html">⚔ Mayela's Realm</a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+        style="color: var(--realm-gold);">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto gap-1">
+          <li class="nav-item"><a class="nav-link active" href="index-S17.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="juegos-S17.html">Juegos</a></li>
+          <li class="nav-item"><a class="nav-link" href="personajes-S17.html">Personajes</a></li>
+          <li class="nav-item"><a class="nav-link" href="comunidad-S17.html">Comunidad</a></li>
+          <li class="nav-item"><a class="nav-link" href="guias-S17.html">Guías</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto-S17.html">Contacto</a></li>
+          <li class="nav-item ms-2">
+            <button class="btn-realm-outline btn btn-sm ripple-container" data-bs-toggle="offcanvas" data-bs-target="#menuLateral">
+              ☰ Explorar
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- OFFCANVAS -->
+  <div class="offcanvas offcanvas-end" id="menuLateral" style="background-color:var(--realm-dark); border-left:2px solid var(--realm-mid);">
+    <div class="offcanvas-header" style="background-color:var(--realm-green); border-bottom:1px solid var(--realm-mid);">
+      <h5 class="offcanvas-title" style="font-family:'Cinzel',serif; color:var(--realm-gold);">⚔ Explora el Realm</h5>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body" style="color:var(--realm-cream);">
+      <p style="color:var(--realm-pale); font-size:.85rem; letter-spacing:.06em; text-transform:uppercase;">Secciones</p>
+      <ul class="list-unstyled">
+        <li class="mb-2"><a href="juegos-S17.html" style="color:var(--realm-pale); text-decoration:none; display:block; padding:10px 14px; border-radius:6px; border-left:3px solid transparent; transition:all .2s;" class="offcanvas-link">🎮 Catálogo de juegos</a></li>
+        <li class="mb-2"><a href="personajes-S17.html" style="color:var(--realm-pale); text-decoration:none; display:block; padding:10px 14px; border-radius:6px; border-left:3px solid transparent; transition:all .2s;">🗡️ Personajes</a></li>
+        <li class="mb-2"><a href="guias-S17.html" style="color:var(--realm-pale); text-decoration:none; display:block; padding:10px 14px; border-radius:6px; border-left:3px solid transparent; transition:all .2s;">📖 Guías</a></li>
+        <li class="mb-2"><a href="comunidad-S17.html" style="color:var(--realm-pale); text-decoration:none; display:block; padding:10px 14px; border-radius:6px; border-left:3px solid transparent; transition:all .2s;">🧑‍🤝‍🧑 Comunidad</a></li>
+        <li class="mb-2"><a href="contacto-S17.html" style="color:var(--realm-pale); text-decoration:none; display:block; padding:10px 14px; border-radius:6px; border-left:3px solid transparent; transition:all .2s;">✉️ Contacto</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- MODAL DLC -->
+  <div class="modal fade" id="modalDLC" tabindex="-1" aria-labelledby="modalDLCLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content realm-modal-content">
+        <div class="modal-header realm-modal-header">
+          <h5 class="modal-title" id="modalDLCLabel" style="font-family:'Cinzel',serif; color:var(--realm-gold);">🗡️ Nuevo DLC confirmado</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body" style="padding:24px;">
+          <p>El DLC <strong style="color:var(--realm-gold);">"Fragmentos del Tiempo"</strong> llegará a Nintendo Switch en diciembre de 2026.</p>
+          <ul>
+            <li>3 nuevos santuarios en las Islas del Cielo</li>
+            <li>Armadura exclusiva: Traje del Héroe Ancestral</li>
+            <li>Misión de historia: El último recuerdo de Zelda</li>
+          </ul>
+        </div>
+        <div class="modal-footer" style="border-top:1px solid var(--realm-mid);">
+          <button type="button" class="btn-realm-outline btn btn-sm ripple-container" data-bs-dismiss="modal">Cerrar</button>
+          <a href="juegos-S17.html" class="btn-realm-gold btn btn-sm ripple-container">Ver juegos →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============= HERO ============= -->
+  <section class="hero-section" id="hero">
+    <div class="hero-stars" id="hero-stars"></div>
+    <div class="hero-scan"></div>
+    <div class="hero-vignette"></div>
+    <div class="triforce-bg">▲</div>
+    <div id="particles-container"></div>
+
+    <div class="container position-relative" style="z-index:2;">
+      <div style="margin-bottom:20px; animation: fade-up 0.8s ease both;">
+        <span class="realm-badge">Nintendo Switch</span>
+        <span class="realm-badge">Breath of the Wild</span>
+        <span class="realm-badge">Tears of the Kingdom</span>
+      </div>
+      <h1 class="hero-title" id="hero-title">Mayela's Realm<br>of Triforce</h1>
+      <p class="hero-subtitle">El sitio de fans de The Legend of Zelda en español. Guías, personajes, comunidad y noticias.</p>
+      <div class="hero-btns d-flex gap-3 justify-content-center flex-wrap">
+        <button class="btn-realm-gold btn ripple-container" data-bs-toggle="modal" data-bs-target="#modalDLC" data-sound="sword">
+          📢 Nuevo DLC
+        </button>
+        <a href="guias-S17.html" class="btn-realm-gold btn ripple-container" data-sound="click">📖 Ver guías</a>
+        <a href="comunidad-S17.html" class="btn-realm-outline btn ripple-container" data-sound="click">🧑‍🤝‍🧑 Unirme</a>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <span>SCROLL</span>
+      <span style="font-size:1.2rem;">▼</span>
+    </div>
+  </section>
+
+  <!-- ============= STATS ============= -->
+  <section class="section-alt">
+    <div class="container">
+      <div class="row g-4 text-center">
+        <div class="col-6 col-md-3 reveal">
+          <div class="stat-card">
+            <div class="stat-number" data-target="120">0</div>
+            <div class="stat-label">Santuarios BotW</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3 reveal" style="transition-delay:.1s;">
+          <div class="stat-card">
+            <div class="stat-number" data-target="152">0</div>
+            <div class="stat-label">Santuarios TotK</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3 reveal" style="transition-delay:.2s;">
+          <div class="stat-card">
+            <div class="stat-number" data-target="20">0</div>
+            <div class="stat-label">Juegos en la saga</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3 reveal" style="transition-delay:.3s;">
+          <div class="stat-card">
+            <div class="stat-number" data-target="432">0</div>
+            <div class="stat-label">Miembros en Discord</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============= ALERTA ============= -->
+  <section class="section-main">
+    <div class="container reveal">
+      <div class="realm-alert" role="alert">
+        <strong>🎉 ¡Maratón 2026!</strong> El Maratón de Zelda arranca el 15 de diciembre. <a href="comunidad-S17.html" style="color:var(--realm-gold);">Inscríbete aquí →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============= CAROUSEL ============= -->
+  <section class="section-alt">
+    <div class="container reveal">
+      <h2 class="section-title">Mundos de la saga</h2>
+      <div id="carruselHero" class="carousel slide" data-bs-ride="carousel" style="border:2px solid var(--realm-mid); border-radius:14px; overflow:hidden;">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carruselHero" data-bs-slide-to="0" class="active" style="background-color:var(--realm-gold);"></button>
+          <button type="button" data-bs-target="#carruselHero" data-bs-slide-to="1" style="background-color:var(--realm-gold);"></button>
+          <button type="button" data-bs-target="#carruselHero" data-bs-slide-to="2" style="background-color:var(--realm-gold);"></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="imagenes/carrusel1.jpg" class="d-block w-100" alt="BotW" style="filter:brightness(0.72);">
+            <div class="carousel-caption" style="background:linear-gradient(transparent,rgba(13,27,15,0.92)); border-radius:0 0 14px 14px; bottom:0; left:0; right:0; padding:28px 32px; text-align:left;">
+              <h4 style="font-family:'Cinzel',serif; color:var(--realm-gold); font-weight:700;">Breath of the Wild</h4>
+              <p style="color:var(--realm-cream); margin:0;">Nintendo Switch · 2017 — El primer Zelda de mundo abierto.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="imagenes/carrusel2.jpg" class="d-block w-100" alt="TotK" style="filter:brightness(0.72);">
+            <div class="carousel-caption" style="background:linear-gradient(transparent,rgba(13,27,15,0.92)); border-radius:0 0 14px 14px; bottom:0; left:0; right:0; padding:28px 32px; text-align:left;">
+              <h4 style="font-family:'Cinzel',serif; color:var(--realm-gold); font-weight:700;">Tears of the Kingdom</h4>
+              <p style="color:var(--realm-cream); margin:0;">Nintendo Switch · 2023 — Islas del Cielo y Ultrahand.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="imagenes/carrusel3.jpg" class="d-block w-100" alt="OoT" style="filter:brightness(0.72);">
+            <div class="carousel-caption" style="background:linear-gradient(transparent,rgba(13,27,15,0.92)); border-radius:0 0 14px 14px; bottom:0; left:0; right:0; padding:28px 32px; text-align:left;">
+              <h4 style="font-family:'Cinzel',serif; color:var(--realm-gold); font-weight:700;">Ocarina of Time</h4>
+              <p style="color:var(--realm-cream); margin:0;">Nintendo 64 · 1998 — El clásico de acción 3D.</p>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carruselHero" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span></button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carruselHero" data-bs-slide="next"><span class="carousel-control-next-icon"></span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============= VIDEO YOUTUBE ============= -->
+  <section class="section-main">
+    <div class="container reveal">
+      <h2 class="section-title">🎬 Zelda en Video</h2>
+      <div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden; border-radius:14px; border:2px solid var(--realm-mid);">
+        <iframe
+          src="https://www.youtube.com/embed/vcuUu53PV2E?si=RbzCp2Qp1QykGb9x"
+          title="YouTube video player"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+          style="position:absolute; top:0; left:0; width:100%; height:100%;">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============= CARDS ============= -->
+  <section class="section-main">
+    <div class="container">
+      <h2 class="section-title reveal">Juegos principales</h2>
+      <div class="row g-4">
+        <div class="col-md-4 reveal reveal-left">
+          <div class="realm-card card border-0">
+            <div class="img-wrap"><img src="imagenes/BreaTho.jpg" alt="BotW"></div>
+            <div class="card-body">
+              <h5 class="card-title">Breath of the Wild</h5>
+              <p class="card-text">Mundo abierto, 120 santuarios y libertad total para explorar Hyrule.</p>
+              <span style="display:inline-block; background:rgba(240,192,64,0.15); color:var(--realm-gold); border:1px solid rgba(240,192,64,0.4); padding:2px 10px; border-radius:20px; font-size:.8rem;">Nintendo Switch</span>
+            </div>
+            <div class="card-footer">
+              <a href="guias-S17.html" class="btn-realm-gold btn btn-sm ripple-container" data-sound="click">Ver guía →</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 reveal" style="transition-delay:.15s;">
+          <div class="realm-card card border-0">
+            <div class="img-wrap"><img src="imagenes/Tirso.jpg" alt="TotK"></div>
+            <div class="card-body">
+              <h5 class="card-title">Tears of the Kingdom</h5>
+              <p class="card-text">Islas del Cielo, Profundidades y construcción libre con Ultrahand.</p>
+              <span style="display:inline-block; background:rgba(240,192,64,0.15); color:var(--realm-gold); border:1px solid rgba(240,192,64,0.4); padding:2px 10px; border-radius:20px; font-size:.8rem;">Nintendo Switch</span>
+            </div>
+            <div class="card-footer">
+              <a href="guias-S17.html" class="btn-realm-gold btn btn-sm ripple-container" data-sound="click">Ver guía →</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 reveal reveal-right" style="transition-delay:.3s;">
+          <div class="realm-card card border-0">
+            <div class="img-wrap"><img src="imagenes/Oot.jpg" alt="OoT"></div>
+            <div class="card-body">
+              <h5 class="card-title">Ocarina of Time</h5>
+              <p class="card-text">El clásico de N64. Considerado uno de los mejores videojuegos de la historia.</p>
+              <span style="display:inline-block; background:rgba(168,196,122,0.15); color:var(--realm-pale); border:1px solid rgba(168,196,122,0.4); padding:2px 10px; border-radius:20px; font-size:.8rem;">Nintendo 64</span>
+            </div>
+            <div class="card-footer">
+              <a href="guias-S17.html" class="btn-realm-outline btn btn-sm ripple-container" data-sound="click">Ver guía →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="realm-divider">
+
+  <!-- ============= PROGRESS ============= -->
+  <section class="section-main pt-0">
+    <div class="container reveal">
+      <h2 class="section-title">Popularidad en el Realm</h2>
+      <div class="mb-4">
+        <div class="d-flex justify-content-between mb-1">
+          <span style="color:var(--realm-cream);">Breath of the Wild</span>
+          <span style="color:var(--realm-gold); font-weight:700;">92%</span>
+        </div>
+        <div class="realm-progress-wrap">
+          <div class="realm-progress-bar" data-width="92">92%</div>
+        </div>
+      </div>
+      <div class="mb-4">
+        <div class="d-flex justify-content-between mb-1">
+          <span style="color:var(--realm-cream);">Tears of the Kingdom</span>
+          <span style="color:var(--realm-gold); font-weight:700;">85%</span>
+        </div>
+        <div class="realm-progress-wrap">
+          <div class="realm-progress-bar" data-width="85" style="background:linear-gradient(to right,var(--realm-pale),#c0e090);">85%</div>
+        </div>
+      </div>
+      <div class="mb-4">
+        <div class="d-flex justify-content-between mb-1">
+          <span style="color:var(--realm-cream);">Ocarina of Time</span>
+          <span style="color:var(--realm-gold); font-weight:700;">78%</span>
+        </div>
+        <div class="realm-progress-wrap">
+          <div class="realm-progress-bar" data-width="78" style="background:linear-gradient(to right,var(--realm-light),#9aba6a);">78%</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============= LIST GROUP ============= -->
+  <section class="section-main">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-6 reveal-left">
+          <h2 class="section-title">Noticias recientes</h2>
+          <ul class="list-group">
+            <li class="list-group-item realm-list-item d-flex justify-content-between align-items-center">
+              DLC "Fragmentos del Tiempo" confirmado
+              <span style="background:rgba(240,192,64,0.15); color:var(--realm-gold); border:1px solid rgba(240,192,64,0.5); padding:2px 10px; border-radius:20px; font-size:.8rem; white-space:nowrap;">Nuevo</span>
+            </li>
+            <li class="list-group-item realm-list-item d-flex justify-content-between align-items-center">
+              Guía de TotK actualizada con parche 1.2.1
+              <span style="background:rgba(168,196,122,0.15); color:var(--realm-pale); border:1px solid rgba(168,196,122,0.4); padding:2px 10px; border-radius:20px; font-size:.8rem; white-space:nowrap;">Guías</span>
+            </li>
+            <li class="list-group-item realm-list-item d-flex justify-content-between align-items-center">
+              Maratón Zelda 2026 — 78 inscripciones
+              <span style="background:rgba(168,196,122,0.15); color:var(--realm-pale); border:1px solid rgba(168,196,122,0.4); padding:2px 10px; border-radius:20px; font-size:.8rem; white-space:nowrap;">Evento</span>
+            </li>
+            <li class="list-group-item realm-list-item d-flex justify-content-between align-items-center">
+              Trivia Zelda — viernes 8pm GMT-6
+              <span style="background:rgba(58,90,42,0.5); color:var(--realm-cream); border:1px solid var(--realm-mid); padding:2px 10px; border-radius:20px; font-size:.8rem; white-space:nowrap;">Semanal</span>
+            </li>
+          </ul>
+        </div>
+        <div class="col-lg-6 mt-4 mt-lg-0 reveal-right">
+          <h2 class="section-title">Próximos eventos</h2>
+          <div style="background:#101f12; border:1px solid var(--realm-mid); border-radius:12px; overflow:hidden;">
+            <div style="padding:16px 20px; border-bottom:1px solid var(--realm-mid);">
+              <div style="color:var(--realm-gold); font-family:'Cinzel',serif; font-weight:700;">10 DIC</div>
+              <div style="color:var(--realm-cream);">Cierre de inscripciones al Maratón</div>
+            </div>
+            <div style="padding:16px 20px; border-bottom:1px solid var(--realm-mid);">
+              <div style="color:var(--realm-gold); font-family:'Cinzel',serif; font-weight:700;">15 DIC</div>
+              <div style="color:var(--realm-cream);">Maratón Zelda 2026 — Inicio</div>
+            </div>
+            <div style="padding:16px 20px;">
+              <div style="color:var(--realm-gold); font-family:'Cinzel',serif; font-weight:700;">28 NOV</div>
+              <div style="color:var(--realm-cream);">Trivia especial — 25 años de Majora's Mask</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MINIJUEGO PIXEL ART -->
+  <section class="section-alt" id="minigame-section">
+    <div class="container">
+      <h2 class="section-title text-center">⚔ Minijuego Pixel Art</h2>
+      <p class="text-center mb-4" style="color:var(--realm-pale); font-style:italic;">Estilo 1986 · El anciano entrega la espada a Link</p>
+      <div class="d-flex justify-content-center align-items-center flex-column gap-3">
+        <canvas id="pixelCanvas" width="512" height="288"
+          style="image-rendering:pixelated; border:3px solid #3a5a2a; border-radius:8px; background:#000; max-width:100%;"></canvas>
+        <div class="d-flex gap-2 flex-wrap justify-content-center">
+          <button id="mg-btn-action" class="btn-realm-gold btn ripple-container">▶ Interactuar [Espacio]</button>
+          <button id="mg-btn-reset"  class="btn-realm-outline btn ripple-container">↺ Reiniciar</button>
+        </div>
+        <div id="mg-dialog" style="
+          font-family:'Courier New',monospace; color:#f8b800;
+          font-size:clamp(.8rem,1.8vw,.95rem);
+          text-align:center; min-height:2em; letter-spacing:.05em; margin-top:.3rem;
+        "></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="realm-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <h5>⚔ Mayela's Realm</h5>
+          <p style="font-size:.9rem;">Sitio de fans de The Legend of Zelda en español. Guías, comunidad y noticias de la saga desde 2024.</p>
+        </div>
+        <div class="col-md-4">
+          <h5>Navegación</h5>
+          <ul class="list-unstyled" style="font-size:.9rem;">
+            <li><a href="juegos-S17.html">🎮 Juegos</a></li>
+            <li><a href="personajes-S17.html">🗡️ Personajes</a></li>
+            <li><a href="guias-S17.html">📖 Guías</a></li>
+            <li><a href="comunidad-S17.html">🧑‍🤝‍🧑 Comunidad</a></li>
+            <li><a href="contacto-S17.html">✉️ Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h5>📜 Newsletter del Realm</h5>
+          <p style="font-size:.88rem; color:var(--realm-light); margin-bottom:.8rem;">Recibe noticias de Hyrule en tu correo.</p>
+          <form id="newsletter-form" class="d-flex gap-2" novalidate>
+            <input type="email" id="nlEmail" class="realm-input flex-grow-1" placeholder="tu@correo.com" required style="font-size:.85rem; padding:.4rem .7rem;">
+            <button type="submit" class="btn-realm-gold btn ripple-container" data-sound="success" style="white-space:nowrap;">▲ Unirme</button>
+          </form>
+        </div>
+      </div>
+      <hr style="border-color:var(--realm-mid); margin:32px 0 16px;">
+      <p class="text-center mb-0" style="font-size:.82rem; color:var(--realm-light);">
+        Mayela's Realm of Triforce © 2026 — Sitio de fans, no afiliado a Nintendo Co., Ltd.
+      </p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+  // =============================================
+  // MAYELA'S REALM — JavaScript S17
+  // =============================================
+
+  // ---- 0. LOADING SCREEN ----
+  (function() {
+    const ls = document.getElementById('loading-screen');
+    const slogan = document.getElementById('ls-slogan');
+    setTimeout(() => { if (slogan) slogan.style.opacity = '1'; }, 300);
+    setTimeout(() => {
+      if (ls) {
+        ls.style.opacity = '0';
+        setTimeout(() => { ls.style.display = 'none'; }, 850);
+      }
+    }, 2400);
+  })();
+
+  // ---- 1. WEB AUDIO API ----
+  const AudioCtx = window.AudioContext || window.webkitAudioContext;
+  let audioCtx = null;
+
+  function getCtx() {
+    if (!audioCtx) audioCtx = new AudioCtx();
+    return audioCtx;
+  }
+
+  function playTone(type = 'click') {
+    try {
+      const ctx = getCtx();
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+
+      if (type === 'sword') {
+        osc.type = 'sawtooth';
+        osc.frequency.setValueAtTime(440, ctx.currentTime);
+        osc.frequency.exponentialRampToValueAtTime(880, ctx.currentTime + 0.08);
+        osc.frequency.exponentialRampToValueAtTime(660, ctx.currentTime + 0.18);
+        gain.gain.setValueAtTime(0.18, ctx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.35);
+        osc.start(ctx.currentTime);
+        osc.stop(ctx.currentTime + 0.35);
+      } else if (type === 'success') {
+        const notes = [523, 659, 784, 1047];
+        notes.forEach((freq, i) => {
+          const o = ctx.createOscillator();
+          const g = ctx.createGain();
+          o.connect(g); g.connect(ctx.destination);
+          o.type = 'sine';
+          o.frequency.value = freq;
+          g.gain.setValueAtTime(0, ctx.currentTime + i * 0.1);
+          g.gain.linearRampToValueAtTime(0.15, ctx.currentTime + i * 0.1 + 0.05);
+          g.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + i * 0.1 + 0.2);
+          o.start(ctx.currentTime + i * 0.1);
+          o.stop(ctx.currentTime + i * 0.1 + 0.25);
+        });
+        return;
+      } else {
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(600, ctx.currentTime);
+        osc.frequency.exponentialRampToValueAtTime(300, ctx.currentTime + 0.1);
+        gain.gain.setValueAtTime(0.1, ctx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.12);
+        osc.start(ctx.currentTime);
+        osc.stop(ctx.currentTime + 0.15);
+      }
+    } catch(e) {}
+  }
+
+  document.querySelectorAll('[data-sound]').forEach(el => {
+    el.addEventListener('click', () => playTone(el.dataset.sound));
+  });
+
+  // ---- 2. RIPPLE EFFECT ----
+  document.querySelectorAll('.ripple-container').forEach(btn => {
+    btn.addEventListener('click', function(e) {
+      const rect = this.getBoundingClientRect();
+      const ripple = document.createElement('span');
+      ripple.classList.add('ripple');
+      const size = Math.max(rect.width, rect.height);
+      ripple.style.cssText = `width:${size}px;height:${size}px;left:${e.clientX-rect.left-size/2}px;top:${e.clientY-rect.top-size/2}px;`;
+      this.appendChild(ripple);
+      ripple.addEventListener('animationend', () => ripple.remove());
+      this.classList.add('clicked');
+      setTimeout(() => this.classList.remove('clicked'), 300);
+    });
+  });
+
+  // ---- 3. SCROLL REVEAL ----
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        if (entry.target.classList.contains('reveal')) {
+          entry.target.querySelectorAll('.realm-progress-bar[data-width]').forEach(bar => {
+            setTimeout(() => { bar.style.width = bar.dataset.width + '%'; }, 200);
+          });
+          entry.target.querySelectorAll('.stat-number[data-target]').forEach(el => {
+            animateCounter(el);
+          });
+        }
+      }
+    });
+  }, { threshold: 0.15 });
+
+  document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(el => {
+    observer.observe(el);
+  });
+
+  // ---- 4. CONTADOR ANIMADO ----
+  function animateCounter(el) {
+    const target = parseInt(el.dataset.target);
+    const duration = 1600;
+    const start = performance.now();
+    function step(now) {
+      const progress = Math.min((now - start) / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      el.textContent = Math.round(target * eased);
+      if (progress < 1) requestAnimationFrame(step);
+      else el.textContent = target;
+    }
+    requestAnimationFrame(step);
+  }
+
+  // ---- 5. NAVBAR SCROLL ----
+  const nav = document.getElementById('mainNav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 60);
+  });
+
+  // ---- 6. TOAST ----
+  function showToast(msg, delay = 0) {
+    const toast = document.getElementById('realm-toast');
+    const msgEl = document.getElementById('toast-msg');
+    setTimeout(() => {
+      msgEl.textContent = msg;
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 3200);
+    }, delay);
+  }
+
+  showToast('¡Bienvenido al Realm, héroe! 🗡️', 1500);
+
+  document.getElementById('modalDLC').addEventListener('shown.bs.modal', () => {
+    showToast('📢 Nuevo DLC disponible');
+  });
+
+  document.getElementById('newsletter-form').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const em = document.getElementById('nlEmail').value.trim();
+    if (!em) { showToast('⚠ Escribe tu correo'); return; }
+    playTone('success');
+    showToast('📜 ¡' + em + ' suscrito al Realm!');
+    e.target.reset();
+  });
+
+  // ---- 7. PARTÍCULAS ----
+  const pContainer = document.getElementById('particles-container');
+  function createParticle() {
+    const p = document.createElement('div');
+    p.classList.add('particle');
+    const size = Math.random() * 4 + 2;
+    const duration = Math.random() * 12 + 8;
+    const delay = Math.random() * 6;
+    p.style.cssText = `width:${size}px;height:${size}px;left:${Math.random()*100}%;animation-duration:${duration}s;animation-delay:${delay}s;opacity:0;`;
+    pContainer.appendChild(p);
+    setTimeout(() => p.remove(), (duration + delay) * 1000);
+  }
+  for (let i = 0; i < 20; i++) createParticle();
+  setInterval(() => createParticle(), 1200);
+
+  // ---- 8. CURSOR TRAIL ----
+  document.addEventListener('mousemove', (e) => {
+    if (Math.random() > 0.85) {
+      const dot = document.createElement('div');
+      dot.classList.add('cursor-dot');
+      dot.style.left = e.clientX - 4 + 'px';
+      dot.style.top  = e.clientY - 4 + 'px';
+      document.body.appendChild(dot);
+      setTimeout(() => dot.remove(), 800);
+    }
+  });
+
+  // ---- 9. PARALLAX ----
+  window.addEventListener('scroll', () => {
+    if (window.innerWidth > 768) {
+      const hero = document.getElementById('hero');
+      const scrollY = window.scrollY;
+      if (hero) hero.style.backgroundPosition = `center ${scrollY * 0.3}px`;
+      const triBg = document.querySelector('.triforce-bg');
+      if (triBg) triBg.style.transform = `translate(-50%, calc(-50% + ${scrollY * 0.1}px))`;
+    }
+  });
+
+  // ---- 10. ESTRELLAS ----
+  const starsContainer = document.getElementById('hero-stars');
+  for (let i = 0; i < 90; i++) {
+    const s = document.createElement('div');
+    s.classList.add('star');
+    const size = Math.random() * 2.5 + 0.5;
+    s.style.cssText = `width:${size}px;height:${size}px;left:${Math.random()*100}%;top:${Math.random()*100}%;animation-duration:${Math.random()*4+3}s;animation-delay:${Math.random()*6}s;`;
+    starsContainer.appendChild(s);
+  }
+
+  // ---- 11. MÚSICA ----
+  const lullabyAudio = new Audio("music/Zelda's Lullaby - The Legend of Zelda Ocarina Of Time.mp3");
+  lullabyAudio.loop = true;
+  lullabyAudio.volume = 0.45;
+
+  function fadeAudio(audio, targetVol, duration) {
+    const steps = 30, stepTime = duration / steps, startVol = audio.volume, delta = (targetVol - startVol) / steps;
+    let step = 0;
+    const interval = setInterval(() => {
+      step++;
+      audio.volume = Math.min(1, Math.max(0, startVol + delta * step));
+      if (step >= steps) clearInterval(interval);
+    }, stepTime);
+  }
+
+  const musicBtn = document.getElementById('music-btn');
+  let musicPlaying = false;
+
+  musicBtn.addEventListener('click', () => {
+    musicPlaying = !musicPlaying;
+    if (musicPlaying) {
+      lullabyAudio.play().then(() => {
+        lullabyAudio.volume = 0;
+        fadeAudio(lullabyAudio, 0.45, 1500);
+        musicBtn.textContent = '🔊';
+        musicBtn.classList.add('playing');
+        showToast("🎵 Zelda's Lullaby — reproduciendo");
+      }).catch(() => { musicPlaying = false; showToast('⚠ Activa el audio en tu navegador'); });
+    } else {
+      fadeAudio(lullabyAudio, 0, 800);
+      setTimeout(() => lullabyAudio.pause(), 850);
+      musicBtn.textContent = '🎵';
+      musicBtn.classList.remove('playing');
+      showToast('🔇 Música pausada');
+    }
+  });
+
+  // ---- 12. NAVI ----
+  const navi = document.getElementById('navi');
+  let naviX = window.innerWidth * 0.7, naviY = window.innerHeight * 0.3;
+  let naviVX = (Math.random()-0.5)*2, naviVY = (Math.random()-0.5)*2;
+  let naviTargetX = naviX, naviTargetY = naviY, naviTimer = 0;
+
+  function moveNavi() {
+    naviTimer++;
+    if (naviTimer % 90 === 0) {
+      naviTargetX = Math.random() * (window.innerWidth - 80) + 40;
+      naviTargetY = Math.random() * (window.innerHeight - 80) + 40;
+    }
+    naviVX += (naviTargetX - naviX) * 0.003;
+    naviVY += (naviTargetY - naviY) * 0.003;
+    const speed = Math.sqrt(naviVX*naviVX + naviVY*naviVY);
+    if (speed > 3) { naviVX = (naviVX/speed)*3; naviVY = (naviVY/speed)*3; }
+    naviX += naviVX; naviY += naviVY;
+    if (naviX < 20) { naviX = 20; naviVX = Math.abs(naviVX); }
+    if (naviX > window.innerWidth-30)  { naviX = window.innerWidth-30;  naviVX = -Math.abs(naviVX); }
+    if (naviY < 20) { naviY = 20; naviVY = Math.abs(naviVY); }
+    if (naviY > window.innerHeight-30) { naviY = window.innerHeight-30; naviVY = -Math.abs(naviVY); }
+    navi.style.left = naviX + 'px';
+    navi.style.top  = naviY + 'px';
+    if (naviTimer % 4 === 0 && speed > 0.5) {
+      const trail = document.createElement('div');
+      trail.classList.add('navi-trail');
+      trail.style.left = (naviX+4) + 'px';
+      trail.style.top  = (naviY+4) + 'px';
+      document.body.appendChild(trail);
+      setTimeout(() => trail.remove(), 600);
+    }
+    requestAnimationFrame(moveNavi);
+  }
+
+  navi.style.position = 'fixed';
+  moveNavi();
+  navi.addEventListener('click', () => {
+    playTone('click');
+    showToast('💬 ¡Hey! ¡Listen! — Navi');
+    naviVX = (Math.random()-0.5)*10;
+    naviVY = (Math.random()-0.5)*10;
+  });
+
+  // ---- 13. MINIJUEGO PIXEL ART ----
+  (function() {
+    const canvas = document.getElementById('pixelCanvas');
+    if (!canvas) return;
+    canvas.setAttribute('tabindex','0');
+    canvas.style.outline = 'none';
+    const ctx = canvas.getContext('2d');
+    const W = canvas.width, H = canvas.height, S = 2, GW = W/S, GH = H/S;
+    const P = {
+      black:'#000000', wallR:'#b82000', dkWallR:'#781000',
+      floorD:'#181818', floorL:'#282828', skin:'#f8b878',
+      white:'#f8f8f8', ltGray:'#b8b8b8', gray:'#787878', dkGray:'#383838',
+      gold:'#f8b800', dkGold:'#b87800', brown:'#885000', dkBrown:'#481800',
+      red:'#d82000', orange:'#f85800', blue:'#0058f8', ltBlue:'#60a8f8',
+      tunic:'#00a800', dkTunic:'#006000', robe:'#b0b0f8', dkRobe:'#6060b0',
+      shadow:'rgba(0,0,0,0.45)',
+    };
+    function px(x,y,w,h,c){ctx.fillStyle=c;ctx.fillRect(Math.round(x)*S,Math.round(y)*S,(w||1)*S,(h||1)*S);}
+    function drawBG(fr) {
+      ctx.fillStyle=P.black; ctx.fillRect(0,0,W,H);
+      for(let gx=0;gx<GW;gx+=8){const row=Math.floor(gx/8);px(gx,0,8,8,row%2===0?P.wallR:P.dkWallR);px(gx,8,8,8,row%2===0?P.dkWallR:P.wallR);px(gx,GH-16,8,8,row%2===0?P.wallR:P.dkWallR);px(gx,GH-8,8,8,row%2===0?P.dkWallR:P.wallR);}
+      for(let gy=16;gy<GH-16;gy+=8){const row=Math.floor(gy/8);px(0,gy,8,8,row%2===0?P.wallR:P.dkWallR);px(GW-8,gy,8,8,row%2===0?P.dkWallR:P.wallR);}
+      ctx.fillStyle=P.floorD; ctx.fillRect(8*S,16*S,(GW-16)*S,(GH-32)*S);
+      for(let gy=16;gy<GH-16;gy+=8) for(let gx=8;gx<GW-8;gx+=8) if((Math.floor(gx/8)+Math.floor(gy/8))%2===0) px(gx,gy,8,8,P.floorL);
+      drawTorch(32,14,fr); drawTorch(GW-40,14,fr);
+    }
+    function drawTorch(tx,ty,fr) {
+      const t=Math.floor(fr/5)%3; const fc=[P.orange,P.red,P.gold];
+      px(tx,ty,6,4,P.brown); px(tx-1,ty-5,8,6,fc[t]); px(tx,ty-7,6,4,fc[(t+1)%3]); px(tx+1,ty-9,4,4,P.white);
+      ctx.fillStyle='rgba(248,184,0,0.08)'; ctx.beginPath(); ctx.ellipse((tx+3)*S,(ty+4)*S,18*S,10*S,0,0,Math.PI*2); ctx.fill();
+    }
+    function drawOldMan(gx,gy) {
+      ctx.fillStyle=P.shadow; ctx.beginPath(); ctx.ellipse((gx+8)*S,(gy+22)*S,10*S,4*S,0,0,Math.PI*2); ctx.fill();
+      px(gx+2,gy+8,12,14,P.robe); px(gx+3,gy+9,10,12,P.white); px(gx,gy+10,4,6,P.robe); px(gx+12,gy+10,4,6,P.robe);
+      px(gx-1,gy+14,3,3,P.skin); px(gx+14,gy+14,3,3,P.skin); px(gx+2,gy,12,10,P.skin);
+      px(gx+1,gy,2,8,P.white); px(gx+13,gy,2,8,P.white); px(gx+2,gy-2,10,4,P.white);
+      px(gx+4,gy+4,2,2,P.black); px(gx+9,gy+4,2,2,P.black); px(gx+3,gy+21,4,3,P.dkRobe); px(gx+9,gy+21,4,3,P.dkRobe);
+    }
+    function drawLink(gx,gy,hasSword,dir,step) {
+      const bob=Math.floor(step/6)%2;
+      ctx.fillStyle=P.shadow; ctx.beginPath(); ctx.ellipse((gx+8)*S,(gy+24)*S,9*S,3*S,0,0,Math.PI*2); ctx.fill();
+      px(gx-4,gy+10,5,7,P.blue); px(gx-4,gy+10,5,2,P.red); px(gx-3,gy+13,3,2,P.ltBlue);
+      px(gx+1,gy+8,12,14,P.tunic); px(gx+2,gy+9,10,12,P.dkTunic); px(gx+3,gy+10,8,10,P.tunic);
+      if(bob===0){px(gx+2,gy+20,4,5,P.brown);px(gx+8,gy+20,4,5,P.brown);}else{px(gx+2,gy+21,4,4,P.brown);px(gx+8,gy+19,4,6,P.brown);}
+      px(gx+2,gy,12,10,P.skin); px(gx+2,gy-3,12,5,P.tunic); px(gx+4,gy-6,8,4,P.tunic); px(gx+6,gy-9,4,4,P.dkTunic);
+      px(gx+1,gy,2,6,P.gold); px(gx+13,gy,2,6,P.gold);
+      if(dir==='up'){px(gx+4,gy+2,2,2,P.black);px(gx+9,gy+2,2,2,P.black);}
+      else if(dir==='down'){px(gx+4,gy+6,2,2,P.black);px(gx+9,gy+6,2,2,P.black);}
+      else if(dir==='left'){px(gx+3,gy+4,2,2,P.black);}
+      else{px(gx+10,gy+4,2,2,P.black);}
+      if(hasSword){px(gx+14,gy+8,14,2,P.ltGray);px(gx+26,gy+7,2,4,P.white);px(gx+14,gy+6,2,6,P.gold);px(gx+10,gy+8,4,2,P.brown);}
+    }
+    function drawSwordOffer(gx,gy) {
+      px(gx,gy,18,2,P.ltGray); px(gx+16,gy-1,2,4,P.white); px(gx-1,gy-2,2,6,P.gold); px(gx-5,gy,5,2,P.brown); px(gx+2,gy,6,1,P.white);
+    }
+    function drawDialog(lines) {
+      const bx=6,by=GH-42,bw=GW-12,bh=36;
+      px(bx,by,bw,bh,P.black); ctx.strokeStyle=P.white; ctx.lineWidth=S; ctx.strokeRect(bx*S,by*S,bw*S,bh*S);
+      ctx.fillStyle=P.white; ctx.font=`bold ${6*S}px 'Courier New',monospace`; ctx.textBaseline='top';
+      lines.forEach((l,i)=>ctx.fillText(l,10*S,(by+5+i*11)*S));
+      if(Math.floor(frame/15)%2===0) px(bx+bw-8,by+bh-8,5,5,P.white);
+    }
+    function drawHUD() {
+      ctx.fillStyle=P.white; ctx.font=`bold ${5*S}px 'Courier New',monospace`; ctx.textBaseline='top';
+      ctx.fillText('*XO',12*S,2*S); ctx.fillText('*XO',12*S,8*S); ctx.fillText('*XO',12*S,14*S);
+      ctx.fillText('B',68*S,4*S); ctx.fillText('A',80*S,4*S);
+      ctx.fillStyle=P.red; ctx.fillText('-LIFE-',100*S,2*S);
+      ctx.fillStyle=P.red; [112,118,124].forEach(hx=>ctx.fillText('♥',hx*S,10*S));
+    }
+    const OLD_X=104, OLD_Y=38;
+    let link={x:120,y:100,dir:'up',step:0,hasSword:false};
+    let state='walk', frame=0;
+    const keys={};
+    const DIALOGS=[["IT'S DANGEROUS TO GO","ALONE!  TAKE THIS."],["OLD MAN GIVES YOU","THE SWORD OF EVIL'S BANE!"],["LINK GOT THE SWORD!","COURAGE BURNS WITHIN HIM!"],["LINK: FOR HYRULE,","I WILL NOT FALL!"]];
+    let dIdx=0;
+    function advanceDialog(){dIdx++;if(dIdx===1&&state==='dialog'){state='offer';dIdx=0;}else if(dIdx===1&&state==='offer'){state='receive';dIdx=0;link.hasSword=true;}else if(dIdx===1&&state==='receive'){state='end';dIdx=0;}}
+    canvas.addEventListener('keydown',e=>{keys[e.key]=true;if(['ArrowLeft','ArrowRight','ArrowUp','ArrowDown',' '].includes(e.key))e.preventDefault();if(state!=='walk'&&(e.key===' '||e.key==='Enter'||e.key==='z'||e.key==='Z'))advanceDialog();});
+    canvas.addEventListener('keyup',e=>{keys[e.key]=false;});
+    canvas.addEventListener('mousedown',()=>canvas.focus());
+    canvas.addEventListener('touchstart',()=>canvas.focus());
+    document.getElementById('mg-btn-action').onclick=()=>{if(state==='walk'){link.x=OLD_X+30;link.y=OLD_Y+30;state='dialog';dIdx=0;}else advanceDialog();};
+    document.getElementById('mg-btn-reset').onclick=()=>{link={x:120,y:100,dir:'up',step:0,hasSword:false};state='walk';dIdx=0;frame=0;document.getElementById('mg-dialog').textContent='← → ↑ ↓ / WASD para mover · acércate al anciano';};
+    function update(){frame++;if(state!=='walk')return;const spd=1.4;let mv=false;if(keys['ArrowLeft']||keys['a']||keys['A']){link.x-=spd;link.dir='left';mv=true;}if(keys['ArrowRight']||keys['d']||keys['D']){link.x+=spd;link.dir='right';mv=true;}if(keys['ArrowUp']||keys['w']||keys['W']){link.y-=spd;link.dir='up';mv=true;}if(keys['ArrowDown']||keys['s']||keys['S']){link.y+=spd;link.dir='down';mv=true;}link.x=Math.max(12,Math.min(GW-24,link.x));link.y=Math.max(20,Math.min(GH-24,link.y));link.step=mv?link.step+1:0;if(Math.abs(link.x-OLD_X)<22&&Math.abs(link.y-OLD_Y)<22){link.x=OLD_X+32;link.y=OLD_Y+2;state='dialog';dIdx=0;}}
+    function render(){ctx.clearRect(0,0,W,H);drawBG(frame);drawHUD();drawOldMan(OLD_X,OLD_Y);if(state==='offer'||state==='receive')drawSwordOffer(OLD_X+16,OLD_Y+14);drawLink(link.x,link.y,link.hasSword,link.dir,link.step);if(state==='receive'&&frame%10<5){ctx.fillStyle='rgba(248,184,0,0.15)';ctx.fillRect(0,0,W,H);}if(state==='dialog')drawDialog(DIALOGS[0]);if(state==='offer')drawDialog(DIALOGS[1]);if(state==='receive')drawDialog(DIALOGS[2]);if(state==='end')drawDialog(DIALOGS[3]);}
+    function loop(){update();render();requestAnimationFrame(loop);}
+    document.getElementById('mg-dialog').textContent='← → ↑ ↓ / WASD · haz click en el canvas y mueve a Link hacia el anciano';
+    loop();
+  })();
+  </script>
+
+</body>
+</html>

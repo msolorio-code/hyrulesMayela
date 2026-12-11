@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guías y Walkthroughs de Zelda — Mazmorras OoT, BotW y TotK</title>
+  <meta name="description" content="Guías completas de The Legend of Zelda: mazmorras de Ocarina of Time, Bestias Divinas de Breath of the Wild y templos de Tears of the Kingdom. Tips, secretos y walkthroughs en español.">
+  <meta name="keywords" content="guías Zelda, walkthrough Zelda, mazmorras Ocarina of Time, Bestias Divinas BotW, templos TotK, tips Zelda, secretos Zelda, Hyrule">
+  <meta name="author" content="Mayela Solorio — EBC Campus Sur S17">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Guías de Zelda — Mazmorras y Walkthroughs">
+  <meta property="og:description" content="Guías de mazmorras, Bestias Divinas y templos de OoT, BotW y TotK con tips y secretos.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="CSS/estilos3.css">
+  <link rel="stylesheet" href="CSS/estilos4.css">
+</head>
+<body>
+
+  <div id="loading-screen">
+    <div class="ls-triforce">▲</div>
+    <div class="ls-title">THE LEGEND OF ZELDA</div>
+    <div id="ls-slogan">"It's dangerous to go alone... Take this! ⚔"</div>
+  </div>
+
+  <button id="music-btn" title="Hyrule Field — activar/pausar">🎵</button>
+  <div id="navi">🧚</div>
+  <div id="realm-toast"><strong>⚔ Realm</strong><br><span id="toast-msg"></span></div>
+
+  <nav class="navbar navbar-expand-lg navbar-realm fixed-top" id="mainNavbar">
+    <div class="container">
+      <a class="navbar-brand" href="index-S17.html">⚔ Realm of Triforce</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto gap-2">
+          <li class="nav-item"><a class="nav-link" href="index-S17.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="juegos-S17.html">Juegos</a></li>
+          <li class="nav-item"><a class="nav-link" href="personajes-S17.html">Personajes</a></li>
+          <li class="nav-item"><a class="nav-link active" href="guias-S17.html">Guías</a></li>
+          <li class="nav-item"><a class="nav-link" href="comunidad-S17.html">Comunidad</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto-S17.html">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero-section">
+    <div class="hero-stars" id="hero-stars"></div>
+    <div class="hero-scan"></div>
+    <div class="hero-vignette"></div>
+    <div class="container position-relative z-1 text-center py-5">
+      <div class="hero-title hero-slide-left">Guías & Walkthrough</div>
+      <p class="hero-subtitle">Conquista cada mazmorra — el conocimiento es el arma más poderosa</p>
+      <div class="hero-badges mb-4">
+        <span class="realm-badge">🏰 OoT</span>
+        <span class="realm-badge">🌿 BotW</span>
+        <span class="realm-badge">🌌 TotK</span>
+      </div>
+      <div class="hero-btns d-flex gap-3 flex-wrap justify-content-center">
+        <a href="#mazmorras" class="btn-realm-gold btn ripple-container" data-sound="sword">🗺 Mazmorras</a>
+        <a href="#tips" class="btn-realm-outline btn ripple-container" data-sound="click">💡 Tips rápidos</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-main" id="mazmorras">
+    <div class="container">
+      <h2 class="section-title reveal">🏰 Guías por Juego</h2>
+      <p class="mb-4 reveal" style="color:var(--realm-pale); font-style:italic;">Selecciona un título para ver sus mazmorras principales</p>
+
+      <div class="d-flex gap-2 flex-wrap mb-0 reveal" id="realm-tabs">
+        <button class="realm-tab-btn active" data-tab="oot">Ocarina of Time</button>
+        <button class="realm-tab-btn" data-tab="botw">Breath of the Wild</button>
+        <button class="realm-tab-btn" data-tab="totk">Tears of the Kingdom</button>
+      </div>
+
+      <div class="realm-tab-panel active" id="tab-oot">
+        <div class="dungeon-row">
+          <div class="dungeon-num">01</div>
+          <div>
+            <div class="dungeon-name">🌳 Gran Árbol Deku</div>
+            <div class="dungeon-desc">La primera mazmorra del joven Link. Dentro del árbol moribundo aguardan Queen Gohma y la primera Piedra Espiritual. Lleva bombas y la honda.</div>
+            <span class="dungeon-badge">🧒 Infancia</span>
+            <span class="dungeon-badge">🕷 Jefe: Queen Gohma</span>
+          </div>
+        </div>
+        <div class="dungeon-row">
+          <div class="dungeon-num">02</div>
+          <div>
+            <div class="dungeon-name">⛰ Caverna Dodongo</div>
+            <div class="dungeon-desc">Minas infestadas de Lizalfos y los formidables Dodongo. Las bombas son esenciales para abrir paredes y derrotar al Infernal Dodongo.</div>
+            <span class="dungeon-badge">🧒 Infancia</span>
+            <span class="dungeon-badge">🦕 Jefe: Infernal Dodongo</span>
+          </div>
+        </div>
+        <div class="dungeon-row">
+          <div class="dungeon-num">03</div>
+          <div>
+            <div class="dungeon-name">🌊 Gran Océano Zora</div>
+            <div class="dungeon-desc">Una mazmorra acuática dentro de la ballena Lord Jabu-Jabu. Consigue el boomerang y navega sus intestinos laberínticos para rescatar a Ruto.</div>
+            <span class="dungeon-badge">🧒 Infancia</span>
+            <span class="dungeon-badge">🐙 Jefe: Barinade</span>
+          </div>
+        </div>
+        <div class="dungeon-row">
+          <div class="dungeon-num">04</div>
+          <div>
+            <div class="dungeon-name">🌲 Templo del Bosque</div>
+            <div class="dungeon-desc">Como adulto, Link descubre el Templo del Bosque plagado de fantasmas Poe. Los cuatro cuadros de Phantom Ganon son el desafío central.</div>
+            <span class="dungeon-badge">🧑 Adulto</span>
+            <span class="dungeon-badge">👻 Jefe: Phantom Ganon</span>
+          </div>
+        </div>
+        <div class="dungeon-row">
+          <div class="dungeon-num">05</div>
+          <div>
+            <div class="dungeon-name">🔥 Templo del Fuego</div>
+            <div class="dungeon-desc">En la cima del volcán Montaña de la Muerte. Usa el guantelete de fuego para mover bloques y libera al sabio Darunia de las garras de Volvagia.</div>
+            <span class="dungeon-badge">🧑 Adulto</span>
+            <span class="dungeon-badge">🐉 Jefe: Volvagia</span>
+          </div>
+        </div>
+        <div class="dungeon-row">
+          <div class="dungeon-num">06</div>
+          <div>
+            <div class="dungeon-name">💧 Templo del Agua</div>
+            <div class="dungeon-desc">La mazmorra más larga y compleja de OoT. Manipula los niveles del agua y navega sus tres pisos para enfrentar a Dark Link antes de llegar a Morpha.</div>
+            <span class="dungeon-badge">🧑 Adulto</span>
+            <span class="dungeon-badge">🌀 Jefe: Morpha</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="realm-tab-panel" id="tab-botw">
+        <div class="dungeon-row">
+          <div class="dungeon-num">🌬</div>
+          <div>
+            <div class="dungeon-name">Divine Beast Vah Medoh</div>
+            <div class="dungeon-desc">La bestia divina de los Rito flota en las alturas. Inclina el cuerpo para redirigir la luz solar a cinco terminales. Jefe: Windblight Ganon.</div>
+            <span class="dungeon-badge">🦅 Rito</span>
+            <span class="dungeon-badge">🌬 Viento</span>
+          </div>
+        </div>
+        <div class="dungeon-row">
+          <div class="dungeon-num">🌋</div>
+          <div>
+            <div class="dungeon-name">Divine Beast Vah Rudania</div>
+            <div class="dungeon-desc">Una bestia en forma de salamandra sobre el volcán Eldin. Rota su cuerpo 90° para acceder a nuevas zonas. Jefe: Fireblight Ganon.</div>
+            <span class="dungeon-badge">🦎 Goron</span>
+            <span class="dungeon-badge">🌋 Fuego</span>
+          </div>
+        </div>
+        <div class="dungeon-row">
+          <div class="dungeon-num">💧</div>
+          <div>
+            <div class="dungeon-name">Divine Beast Vah Ruta</div>
+            <div class="dungeon-desc">Bestia elefante de los Zora. Controla la trompa para mover agua y activar los cinco terminales. Jefe: Waterblight Ganon.</div>
+            <span class="dungeon-badge">🐬 Zora</span>
+            <span class="dungeon-badge">💧 Agua</span>
+          </div>
+        </div>
+        <div class="dungeon-row">
+          <div class="dungeon-num">⚡</div>
+          <div>
+            <div class="dungeon-name">Divine Beast Vah Naboris</div>
+            <div class="dungeon-desc">La más difícil — un camello que genera tormentas eléctricas. Sincroniza tres ruedas para ajustar campos eléctricos. Jefe: Thunderblight Ganon.</div>
+            <span class="dungeon-badge">🏜 Gerudo</span>
+            <span class="dungeon-badge">⚡ Rayo</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="realm-tab-panel" id="tab-totk">
+        <div class="dungeon-row">
+          <div class="dungeon-num">🌳</div>
+          <div>
+            <div class="dungeon-name">Templo del Bosque</div>
+            <div class="dungeon-desc">Una raíz gigante en el Bosque Perdido. Usa Ultrahand para mover plataformas de madera y navegar su estructura vertical. Jefe: Marbled Gohma.</div>
+            <span class="dungeon-badge">🌿 Koroks</span>
+            <span class="dungeon-badge">🕷 Marbled Gohma</span>
+          </div>
+        </div>
+        <div class="dungeon-row">
+          <div class="dungeon-num">🔥</div>
+          <div>
+            <div class="dungeon-name">Templo del Fuego</div>
+            <div class="dungeon-desc">Dentro del volcán Eldin con los Gorons. Activa cinco gongs usando minas de fuego y vagonetas propias de TotK. Jefe: Marbled Golem.</div>
+            <span class="dungeon-badge">🦎 Goron</span>
+            <span class="dungeon-badge">⚙ Mecanismos</span>
+          </div>
+        </div>
+        <div class="dungeon-row">
+          <div class="dungeon-num">💧</div>
+          <div>
+            <div class="dungeon-name">Templo del Agua</div>
+            <div class="dungeon-desc">Una isla flotante sobre el Lago Zora. Controla el flujo de agua para girar ruedas y abrir puertas en múltiples niveles. Jefe: Mucktorok.</div>
+            <span class="dungeon-badge">🐬 Zora</span>
+            <span class="dungeon-badge">🌀 Mucktorok</span>
+          </div>
+        </div>
+        <div class="dungeon-row">
+          <div class="dungeon-num">⚡</div>
+          <div>
+            <div class="dungeon-name">Templo del Rayo</div>
+            <div class="dungeon-desc">Una pirámide en el desierto Gerudo. Orienta cuatro rayos de luz en el orden correcto para activar los terminales. Jefe: Queen Gibdo.</div>
+            <span class="dungeon-badge">🏜 Gerudo</span>
+            <span class="dungeon-badge">👑 Queen Gibdo</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt" id="tips">
+    <div class="container">
+      <h2 class="section-title reveal">💡 Tips & Secretos</h2>
+      <div class="row g-3">
+        <div class="col-md-6 reveal"><div class="tip-card"><strong style="color:var(--realm-gold);">⚔ Espada Maestra</strong><br>En OoT, después de sacar la Espada Maestra, sal del Templo del Tiempo y regresa para activar el sello dorado en el pedestal — dispara un rayo que revela un cofre oculto.</div></div>
+        <div class="col-md-6 reveal"><div class="tip-card"><strong style="color:var(--realm-gold);">🍗 Cocina de BotW</strong><br>Combinar 5 pimienta picante crea una comida que resiste el frío más extremo — útil para las zonas árticas sin ropa de Rito que se obtiene en la mazmorra.</div></div>
+        <div class="col-md-6 reveal"><div class="tip-card"><strong style="color:var(--realm-gold);">🌙 Luna de Termina</strong><br>En Majora's Mask, puedes ralentizar la caída de la luna tocando la Canción del Tiempo invertida — te da el doble de tiempo pero la música del juego cambia dramáticamente.</div></div>
+        <div class="col-md-6 reveal"><div class="tip-card"><strong style="color:var(--realm-gold);">🏹 Flecha sagrada</strong><br>En TotK, la flecha sagrada combinada con una escala de dragón de luz aumenta su daño en un 300% y puede congelar a Ganon en su segunda fase por 10 segundos.</div></div>
+        <div class="col-md-6 reveal"><div class="tip-card"><strong style="color:var(--realm-gold);">🧪 Pociones</strong><br>En Wind Waker, la tienda de pociones de la Isla Windfall vende pociones de vida a mitad de precio si llevas una botella vacía los jueves en el juego.</div></div>
+        <div class="col-md-6 reveal"><div class="tip-card"><strong style="color:var(--realm-gold);">👁 Ojo de Sheikah</strong><br>En TotK, activar las cuatro torres Sheikah antes de cada mazmorra revela un mapa del 80% de los santuarios y mini-mazmorras de la zona — ahorra horas de exploración.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="realm-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-5"><h5>⚔ Realm of Triforce</h5><p style="color:var(--realm-light);font-size:.9rem;">Fan site educativo. Diseño Web · EBC Campus Sur S-17.</p></div>
+        <div class="col-md-3"><h5>Páginas</h5><ul class="list-unstyled" style="font-size:.9rem;line-height:2;"><li><a href="index-S17.html">Inicio</a></li><li><a href="juegos-S17.html">Juegos</a></li><li><a href="personajes-S17.html">Personajes</a></li><li><a href="comunidad-S17.html">Comunidad</a></li><li><a href="contacto-S17.html">Contacto</a></li></ul></div>
+        <div class="col-md-4"><h5>La Trifuerza</h5><p style="color:var(--realm-light);font-size:.9rem;">Poder · Sabiduría · Valentía</p><div style="font-size:1.6rem;letter-spacing:.3em;color:var(--realm-gold);">▲ ▲▲</div></div>
+      </div>
+      <hr class="realm-divider my-4">
+      <p class="text-center" style="color:var(--realm-light);font-size:.85rem;">Diseñado por Mayela · EBC Campus Sur · S17 · 2024</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+  (function(){const ls=document.getElementById('loading-screen'),sl=document.getElementById('ls-slogan');setTimeout(()=>{if(sl)sl.style.opacity='1';},300);setTimeout(()=>{if(ls){ls.style.opacity='0';setTimeout(()=>ls.style.display='none',850);}},2400);})();
+  let bgA=null,isP=false;
+  document.getElementById('music-btn').addEventListener('click',()=>{if(!bgA){bgA=new Audio("music/Zora Domain Ocarina of Time Remake Soundtrack (Best quality).mp3");bgA.loop=true;bgA.volume=0;}if(!isP){bgA.play().then(()=>{fade(bgA,.45,1500);isP=true;}).catch(()=>{});}else{fade(bgA,0,800);setTimeout(()=>{bgA.pause();bgA.currentTime=0;},820);isP=false;}});
+  function fade(a,v,d){const s=30,iv=d/s,sv=a.volume,dv=(v-sv)/s;let st=0;const t=setInterval(()=>{st++;a.volume=Math.max(0,Math.min(1,sv+dv*st));if(st>=s)clearInterval(t);},iv);}
+  const AC=window.AudioContext||window.webkitAudioContext;let ac=null;
+  function tone(type){try{if(!ac)ac=new AC();const o=ac.createOscillator(),g=ac.createGain();o.connect(g);g.connect(ac.destination);o.type=type==='sword'?'sawtooth':'sine';o.frequency.setValueAtTime(type==='sword'?400:600,ac.currentTime);o.frequency.exponentialRampToValueAtTime(type==='sword'?100:300,ac.currentTime+(type==='sword'?.3:.12));g.gain.setValueAtTime(.15,ac.currentTime);g.gain.exponentialRampToValueAtTime(.001,ac.currentTime+(type==='sword'?.3:.15));o.start(ac.currentTime);o.stop(ac.currentTime+(type==='sword'?.3:.15));}catch(e){}}
+  document.querySelectorAll('[data-sound]').forEach(el=>el.addEventListener('click',()=>tone(el.dataset.sound)));
+  document.querySelectorAll('.ripple-container').forEach(b=>{b.addEventListener('click',function(e){const r=document.createElement('span');r.classList.add('ripple');const rc=this.getBoundingClientRect(),sz=Math.max(rc.width,rc.height);r.style.cssText='width:'+sz+'px;height:'+sz+'px;left:'+(e.clientX-rc.left-sz/2)+'px;top:'+(e.clientY-rc.top-sz/2)+'px;';this.appendChild(r);r.addEventListener('animationend',()=>r.remove());});});
+  const obs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target);}});},{threshold:.1});
+  document.querySelectorAll('.reveal,.reveal-left,.reveal-right').forEach(el=>obs.observe(el));
+  window.addEventListener('scroll',()=>document.getElementById('mainNavbar').classList.toggle('scrolled',scrollY>60));
+  function showToast(m){const t=document.getElementById('realm-toast');document.getElementById('toast-msg').textContent=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),3000);}
+  const sc=document.getElementById('hero-stars');if(sc)for(let i=0;i<80;i++){const s=document.createElement('div');s.classList.add('star');s.style.cssText='left:'+Math.random()*100+'%;top:'+Math.random()*100+'%;width:'+(1+Math.random()*2.5)+'px;height:'+(1+Math.random()*2.5)+'px;animation-delay:'+Math.random()*4+'s;animation-duration:'+(2+Math.random()*3)+'s;';sc.appendChild(s);}
+  const navi=document.getElementById('navi');let nx=innerWidth*.8,ny=innerHeight*.3,nvx=(Math.random()-.5)*2,nvy=(Math.random()-.5)*2,ntx=nx,nty=ny,nf=0;
+  function mn(){nf++;if(nf%90===0){ntx=60+Math.random()*(innerWidth-120);nty=80+Math.random()*(innerHeight-160);}nvx+=(ntx-nx)*.012;nvy+=(nty-ny)*.012;nvx*=.94;nvy*=.94;nx+=nvx;ny+=nvy;if(nx<20){nx=20;nvx*=-1;}if(nx>innerWidth-40){nx=innerWidth-40;nvx*=-1;}if(ny<60){ny=60;nvy*=-1;}if(ny>innerHeight-40){ny=innerHeight-40;nvy*=-1;}navi.style.left=nx+'px';navi.style.top=ny+'px';if(nf%4===0){const t=document.createElement('div');t.classList.add('navi-trail');t.style.cssText='left:'+(nx+8)+'px;top:'+(ny+8)+'px;';document.body.appendChild(t);setTimeout(()=>t.remove(),700);}requestAnimationFrame(mn);}
+  navi.style.position='fixed';mn();
+  navi.addEventListener('click',()=>{tone('click');showToast('💬 ¡Hey! ¡Listen!');nvx=(Math.random()-.5)*10;nvy=(Math.random()-.5)*10;});
+  document.querySelectorAll('#realm-tabs .realm-tab-btn').forEach(btn=>{
+    btn.addEventListener('click',function(){
+      document.querySelectorAll('#realm-tabs .realm-tab-btn').forEach(b=>b.classList.remove('active'));
+      document.querySelectorAll('.realm-tab-panel').forEach(p=>p.classList.remove('active'));
+      this.classList.add('active');
+      document.getElementById('tab-'+this.dataset.tab).classList.add('active');
+      tone('click');
+    });
+  });
+  </script>
+</body>
+</html>

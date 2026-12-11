@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo de Juegos Zelda — Mayela's Realm of Triforce</title>
+  <meta name="description" content="Catálogo completo de juegos de The Legend of Zelda: desde NES 1986 hasta Tears of the Kingdom 2023. Incluye línea del tiempo, trailers y datos curiosos de cada entrega.">
+  <meta name="keywords" content="juegos Zelda, catálogo Zelda, Breath of the Wild, Tears of the Kingdom, Ocarina of Time, Majora's Mask, Twilight Princess, Nintendo Switch, NES">
+  <meta name="author" content="Mayela Solorio — EBC Campus Sur S17">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Catálogo de Juegos — Mayela's Realm of Triforce">
+  <meta property="og:description" content="Todos los juegos de Zelda desde 1986 hasta hoy, con línea del tiempo y trailers.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="CSS/estilos3.css">
+  <link rel="stylesheet" href="CSS/estilos4.css">
+</head>
+<body>
+
+  <div id="loading-screen">
+    <div class="ls-triforce">▲</div>
+    <div class="ls-title">THE LEGEND OF ZELDA</div>
+    <div id="ls-slogan">"It's dangerous to go alone... Take this! ⚔"</div>
+  </div>
+
+  <button id="music-btn" title="Song of Storms — activar/pausar">🎵</button>
+  <div id="navi">🧚</div>
+  <div id="realm-toast"><strong>⚔ Realm</strong><br><span id="toast-msg"></span></div>
+
+  <nav class="navbar navbar-expand-lg navbar-realm fixed-top" id="mainNavbar">
+    <div class="container">
+      <a class="navbar-brand" href="index-S17.html">⚔ Realm of Triforce</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto gap-2">
+          <li class="nav-item"><a class="nav-link" href="index-S17.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link active" href="juegos-S17.html">Juegos</a></li>
+          <li class="nav-item"><a class="nav-link" href="personajes-S17.html">Personajes</a></li>
+          <li class="nav-item"><a class="nav-link" href="guias-S17.html">Guías</a></li>
+          <li class="nav-item"><a class="nav-link" href="comunidad-S17.html">Comunidad</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto-S17.html">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero-section">
+    <div class="hero-stars" id="hero-stars"></div>
+    <div class="hero-scan"></div>
+    <div class="hero-vignette"></div>
+    <div class="container position-relative z-1 text-center py-5">
+      <div class="hero-title hero-glitch-in">Juegos de la Saga</div>
+      <p class="hero-subtitle">Desde 1986 hasta hoy — cada entrega, una aventura única</p>
+      <div class="hero-badges mb-4">
+        <span class="realm-badge">🗡 2D</span>
+        <span class="realm-badge">🌍 3D</span>
+        <span class="realm-badge">🌬 Open World</span>
+        <span class="realm-badge">📱 Portátil</span>
+      </div>
+      <div class="hero-btns d-flex gap-3 flex-wrap justify-content-center">
+        <a href="#catalogo" class="btn-realm-gold btn ripple-container" data-sound="sword">📜 Ver catálogo</a>
+        <a href="guias-S17.html" class="btn-realm-outline btn ripple-container" data-sound="click">📖 Guías</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FILTROS + GRID DE JUEGOS -->
+  <section class="section-main" id="catalogo">
+    <div class="container">
+      <h2 class="section-title reveal">🎮 Catálogo Completo</h2>
+
+      <div class="d-flex flex-wrap gap-2 mb-4 reveal" id="filter-btns">
+        <button class="btn-realm-gold btn btn-sm ripple-container filter-active" data-filter="all">Todos</button>
+        <button class="btn-realm-outline btn btn-sm ripple-container" data-filter="2d">2D Clásico</button>
+        <button class="btn-realm-outline btn btn-sm ripple-container" data-filter="3d">3D Consola</button>
+        <button class="btn-realm-outline btn btn-sm ripple-container" data-filter="portable">Portátil</button>
+        <button class="btn-realm-outline btn btn-sm ripple-container" data-filter="openworld">Open World</button>
+      </div>
+
+      <div class="row g-3" id="games-grid">
+
+        <div class="col-lg-3 col-md-4 col-sm-6 game-item reveal" data-cat="2d" data-year="1986" data-score="5">
+          <div class="realm-card h-100">
+            <div class="card-body d-flex flex-column">
+              <div class="text-center mb-2" style="font-size:2.8rem;">🗡</div>
+              <h6 class="card-title text-center">The Legend of Zelda</h6>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-2" style="border-top:1px solid var(--realm-mid);">
+                <small style="color:var(--realm-light);">NES · 1986</small>
+                <span style="color:var(--realm-gold); font-size:.8rem;">★★★★★</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6 game-item reveal" data-cat="2d" data-year="1987" data-score="4">
+          <div class="realm-card h-100">
+            <div class="card-body d-flex flex-column">
+              <div class="text-center mb-2" style="font-size:2.8rem;">📜</div>
+              <h6 class="card-title text-center">Zelda II: Adventure of Link</h6>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-2" style="border-top:1px solid var(--realm-mid);">
+                <small style="color:var(--realm-light);">NES · 1987</small>
+                <span style="color:var(--realm-gold); font-size:.8rem;">★★★★☆</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6 game-item reveal" data-cat="2d" data-year="1991" data-score="5">
+          <div class="realm-card h-100">
+            <div class="card-body d-flex flex-column">
+              <div class="text-center mb-2" style="font-size:2.8rem;">🌟</div>
+              <h6 class="card-title text-center">A Link to the Past</h6>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-2" style="border-top:1px solid var(--realm-mid);">
+                <small style="color:var(--realm-light);">SNES · 1991</small>
+                <span style="color:var(--realm-gold); font-size:.8rem;">★★★★★</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6 game-item reveal" data-cat="portable" data-year="1993" data-score="5">
+          <div class="realm-card h-100">
+            <div class="card-body d-flex flex-column">
+              <div class="text-center mb-2" style="font-size:2.8rem;">🌊</div>
+              <h6 class="card-title text-center">Link's Awakening</h6>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-2" style="border-top:1px solid var(--realm-mid);">
+                <small style="color:var(--realm-light);">GB · 1993</small>
+                <span style="color:var(--realm-gold); font-size:.8rem;">★★★★★</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6 game-item reveal" data-cat="3d" data-year="1998" data-score="5">
+          <div class="realm-card h-100">
+            <div class="card-body d-flex flex-column">
+              <div class="text-center mb-2" style="font-size:2.8rem;">🎵</div>
+              <h6 class="card-title text-center">Ocarina of Time</h6>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-2" style="border-top:1px solid var(--realm-mid);">
+                <small style="color:var(--realm-light);">N64 · 1998</small>
+                <span style="color:var(--realm-gold); font-size:.8rem;">★★★★★</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6 game-item reveal" data-cat="3d" data-year="2000" data-score="5">
+          <div class="realm-card h-100">
+            <div class="card-body d-flex flex-column">
+              <div class="text-center mb-2" style="font-size:2.8rem;">🌙</div>
+              <h6 class="card-title text-center">Majora's Mask</h6>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-2" style="border-top:1px solid var(--realm-mid);">
+                <small style="color:var(--realm-light);">N64 · 2000</small>
+                <span style="color:var(--realm-gold); font-size:.8rem;">★★★★★</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6 game-item reveal" data-cat="3d" data-year="2002" data-score="4">
+          <div class="realm-card h-100">
+            <div class="card-body d-flex flex-column">
+              <div class="text-center mb-2" style="font-size:2.8rem;">🌬</div>
+              <h6 class="card-title text-center">Wind Waker</h6>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-2" style="border-top:1px solid var(--realm-mid);">
+                <small style="color:var(--realm-light);">GCN · 2002</small>
+                <span style="color:var(--realm-gold); font-size:.8rem;">★★★★☆</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6 game-item reveal" data-cat="3d" data-year="2006" data-score="5">
+          <div class="realm-card h-100">
+            <div class="card-body d-flex flex-column">
+              <div class="text-center mb-2" style="font-size:2.8rem;">🐺</div>
+              <h6 class="card-title text-center">Twilight Princess</h6>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-2" style="border-top:1px solid var(--realm-mid);">
+                <small style="color:var(--realm-light);">Wii · 2006</small>
+                <span style="color:var(--realm-gold); font-size:.8rem;">★★★★★</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6 game-item reveal" data-cat="3d" data-year="2011" data-score="5">
+          <div class="realm-card h-100">
+            <div class="card-body d-flex flex-column">
+              <div class="text-center mb-2" style="font-size:2.8rem;">🌸</div>
+              <h6 class="card-title text-center">Skyward Sword</h6>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-2" style="border-top:1px solid var(--realm-mid);">
+                <small style="color:var(--realm-light);">Wii · 2011</small>
+                <span style="color:var(--realm-gold); font-size:.8rem;">★★★★★</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6 game-item reveal" data-cat="openworld" data-year="2017" data-score="5">
+          <div class="realm-card h-100">
+            <div class="card-body d-flex flex-column">
+              <div class="text-center mb-2" style="font-size:2.8rem;">🏔</div>
+              <h6 class="card-title text-center">Breath of the Wild</h6>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-2" style="border-top:1px solid var(--realm-mid);">
+                <small style="color:var(--realm-light);">Switch · 2017</small>
+                <span style="color:var(--realm-gold); font-size:.8rem;">★★★★★</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6 game-item reveal" data-cat="openworld" data-year="2023" data-score="5">
+          <div class="realm-card h-100">
+            <div class="card-body d-flex flex-column">
+              <div class="text-center mb-2" style="font-size:2.8rem;">👁</div>
+              <h6 class="card-title text-center">Tears of the Kingdom</h6>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-2" style="border-top:1px solid var(--realm-mid);">
+                <small style="color:var(--realm-light);">Switch · 2023</small>
+                <span style="color:var(--realm-gold); font-size:.8rem;">★★★★★</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6 game-item reveal" data-cat="portable" data-year="2013" data-score="4">
+          <div class="realm-card h-100">
+            <div class="card-body d-flex flex-column">
+              <div class="text-center mb-2" style="font-size:2.8rem;">🔗</div>
+              <h6 class="card-title text-center">A Link Between Worlds</h6>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-2" style="border-top:1px solid var(--realm-mid);">
+                <small style="color:var(--realm-light);">3DS · 2013</small>
+                <span style="color:var(--realm-gold); font-size:.8rem;">★★★★☆</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div id="no-results" class="text-center py-4" style="display:none; color:var(--realm-pale); font-style:italic;">
+        No hay juegos en esta categoría aún.
+      </div>
+    </div>
+  </section>
+
+  <!-- TRAILER DESTACADO -->
+  <section class="section-main">
+    <div class="container">
+      <h2 class="section-title reveal">🎬 Trailer Destacado</h2>
+      <p class="reveal" style="color:var(--realm-pale); font-style:italic; margin-bottom:1.5rem;">The Legend of Zelda: Tears of the Kingdom — Nintendo Switch</p>
+      <div class="reveal" style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden; border-radius:12px; border:2px solid var(--realm-mid); max-width:860px; margin:0 auto;">
+        <iframe
+          src="https://www.youtube.com/embed/xuXHrHRZzLk"
+          title="The Legend of Zelda — Trailer"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+          style="position:absolute; top:0; left:0; width:100%; height:100%; border:0;">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- LÍNEA DEL TIEMPO HORIZONTAL -->
+  <section class="section-alt">
+    <div class="container">
+      <h2 class="section-title reveal">⏳ Línea del Tiempo</h2>
+      <div class="reveal" style="overflow-x:auto; padding-bottom:16px;">
+        <div id="timeline" style="display:flex; gap:0; min-width:700px; position:relative; padding-top:40px;">
+
+          <!-- línea central -->
+          <div style="position:absolute; top:50px; left:0; right:0; height:3px; background:linear-gradient(to right, var(--realm-gold), var(--realm-mid), var(--realm-gold));"></div>
+
+          <!-- nodos -->
+          <div class="tl-node" data-year="1986">
+            <div class="tl-dot">🗡</div>
+            <div class="tl-year">1986</div>
+            <div class="tl-label">Zelda I</div>
+          </div>
+          <div class="tl-node" data-year="1991">
+            <div class="tl-dot">🌟</div>
+            <div class="tl-year">1991</div>
+            <div class="tl-label">Link to the Past</div>
+          </div>
+          <div class="tl-node" data-year="1998">
+            <div class="tl-dot">🎵</div>
+            <div class="tl-year">1998</div>
+            <div class="tl-label">Ocarina of Time</div>
+          </div>
+          <div class="tl-node" data-year="2000">
+            <div class="tl-dot">🌙</div>
+            <div class="tl-year">2000</div>
+            <div class="tl-label">Majora's Mask</div>
+          </div>
+          <div class="tl-node" data-year="2006">
+            <div class="tl-dot">🐺</div>
+            <div class="tl-year">2006</div>
+            <div class="tl-label">Twilight Princess</div>
+          </div>
+          <div class="tl-node" data-year="2017">
+            <div class="tl-dot">🏔</div>
+            <div class="tl-year">2017</div>
+            <div class="tl-label">BotW</div>
+          </div>
+          <div class="tl-node" data-year="2023">
+            <div class="tl-dot">👁</div>
+            <div class="tl-year">2023</div>
+            <div class="tl-label">TotK</div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRIVIA RÁPIDA -->
+  <section class="section-main">
+    <div class="container">
+      <h2 class="section-title reveal">❓ ¿Sabías que...?</h2>
+      <div class="row g-3">
+        <div class="col-md-4 reveal">
+          <div class="realm-alert">
+            <strong>🏆 Mejor puntuado:</strong> Ocarina of Time fue el primer videojuego en obtener puntuación perfecta en Metacritic: 99/100.
+          </div>
+        </div>
+        <div class="col-md-4 reveal">
+          <div class="realm-alert">
+            <strong>🕹 El nombre de Link:</strong> Se llama así porque "conecta" al jugador con el mundo del juego, no por los eslabones de una cadena.
+          </div>
+        </div>
+        <div class="col-md-4 reveal">
+          <div class="realm-alert">
+            <strong>🌙 Majora's Mask:</strong> Se desarrolló en solo 1 año reutilizando assets de OoT — un récord de producción para Nintendo.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="realm-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-5">
+          <h5>⚔ Realm of Triforce</h5>
+          <p style="color:var(--realm-light); font-size:.9rem;">Fan site educativo dedicado a la saga. Diseño Web · EBC Campus Sur S-17.</p>
+        </div>
+        <div class="col-md-3">
+          <h5>Páginas</h5>
+          <ul class="list-unstyled" style="font-size:.9rem; line-height:2;">
+            <li><a href="index-S17.html">Inicio</a></li>
+            <li><a href="personajes-S17.html">Personajes</a></li>
+            <li><a href="guias-S17.html">Guías</a></li>
+            <li><a href="comunidad-S17.html">Comunidad</a></li>
+            <li><a href="contacto-S17.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h5>Saga</h5>
+          <p style="color:var(--realm-light); font-size:.9rem;">© 1986–2024 Nintendo. Fan site sin fines de lucro.</p>
+          <div class="mt-2" style="font-size:1.6rem; letter-spacing:.3em; color:var(--realm-gold);">▲ ▲▲</div>
+        </div>
+      </div>
+      <hr class="realm-divider my-4">
+      <p class="text-center" style="color:var(--realm-light); font-size:.85rem;">Diseñado por Mayela · EBC Campus Sur · S17 · 2024</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+  (function(){const ls=document.getElementById('loading-screen'),sl=document.getElementById('ls-slogan');setTimeout(()=>{if(sl)sl.style.opacity='1';},300);setTimeout(()=>{if(ls){ls.style.opacity='0';setTimeout(()=>ls.style.display='none',850);}},2400);})();
+
+  let bgA=null,isP=false;
+  document.getElementById('music-btn').addEventListener('click',()=>{
+    if(!bgA){bgA=new Audio("music/Kokiri Forest - Zelda Ocarina of Time Chamber Ensemble.mp3");bgA.loop=true;bgA.volume=0;}
+    if(!isP){bgA.play().then(()=>{fade(bgA,0.45,1500);isP=true;}).catch(()=>{});}
+    else{fade(bgA,0,800);setTimeout(()=>{bgA.pause();bgA.currentTime=0;},820);isP=false;}
+  });
+  function fade(a,v,d){const s=30,iv=d/s,sv=a.volume,dv=(v-sv)/s;let st=0;const t=setInterval(()=>{st++;a.volume=Math.max(0,Math.min(1,sv+dv*st));if(st>=s)clearInterval(t);},iv);}
+
+  const AC=window.AudioContext||window.webkitAudioContext;let ac=null;
+  function tone(type){try{if(!ac)ac=new AC();const o=ac.createOscillator(),g=ac.createGain();o.connect(g);g.connect(ac.destination);o.type=type==='sword'?'sawtooth':'sine';o.frequency.setValueAtTime(type==='sword'?400:600,ac.currentTime);o.frequency.exponentialRampToValueAtTime(type==='sword'?100:300,ac.currentTime+(type==='sword'?.3:.12));g.gain.setValueAtTime(.15,ac.currentTime);g.gain.exponentialRampToValueAtTime(.001,ac.currentTime+(type==='sword'?.3:.15));o.start(ac.currentTime);o.stop(ac.currentTime+(type==='sword'?.3:.15));}catch(e){}}
+  document.querySelectorAll('[data-sound]').forEach(el=>el.addEventListener('click',()=>tone(el.dataset.sound)));
+
+  document.querySelectorAll('.ripple-container').forEach(b=>{b.addEventListener('click',function(e){const r=document.createElement('span');r.classList.add('ripple');const rc=this.getBoundingClientRect(),sz=Math.max(rc.width,rc.height);r.style.cssText=`width:${sz}px;height:${sz}px;left:${e.clientX-rc.left-sz/2}px;top:${e.clientY-rc.top-sz/2}px;`;this.appendChild(r);r.addEventListener('animationend',()=>r.remove());});});
+
+  const obs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target);}});},{threshold:.12});
+  document.querySelectorAll('.reveal,.reveal-left,.reveal-right').forEach(el=>obs.observe(el));
+
+  window.addEventListener('scroll',()=>document.getElementById('mainNavbar').classList.toggle('scrolled',scrollY>60));
+
+  function showToast(m){const t=document.getElementById('realm-toast');document.getElementById('toast-msg').textContent=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),3000);}
+
+  const sc=document.getElementById('hero-stars');if(sc)for(let i=0;i<80;i++){const s=document.createElement('div');s.classList.add('star');s.style.cssText=`left:${Math.random()*100}%;top:${Math.random()*100}%;width:${1+Math.random()*2.5}px;height:${1+Math.random()*2.5}px;animation-delay:${Math.random()*4}s;animation-duration:${2+Math.random()*3}s;`;sc.appendChild(s);}
+
+  // Navi
+  const navi=document.getElementById('navi');let nx=innerWidth*.8,ny=innerHeight*.3,nvx=(Math.random()-.5)*2,nvy=(Math.random()-.5)*2,ntx=nx,nty=ny,nf=0;
+  function mn(){nf++;if(nf%90===0){ntx=60+Math.random()*(innerWidth-120);nty=80+Math.random()*(innerHeight-160);}nvx+=(ntx-nx)*.012;nvy+=(nty-ny)*.012;nvx*=.94;nvy*=.94;nx+=nvx;ny+=nvy;if(nx<20){nx=20;nvx*=-1;}if(nx>innerWidth-40){nx=innerWidth-40;nvx*=-1;}if(ny<60){ny=60;nvy*=-1;}if(ny>innerHeight-40){ny=innerHeight-40;nvy*=-1;}navi.style.left=nx+'px';navi.style.top=ny+'px';if(nf%4===0){const t=document.createElement('div');t.classList.add('navi-trail');t.style.cssText=`left:${nx+8}px;top:${ny+8}px;`;document.body.appendChild(t);setTimeout(()=>t.remove(),700);}requestAnimationFrame(mn);}
+  navi.style.position='fixed';mn();
+  navi.addEventListener('click',()=>{tone('click');showToast('💬 ¡Hey! ¡Listen!');nvx=(Math.random()-.5)*10;nvy=(Math.random()-.5)*10;});
+
+  // ---- FILTRO DE JUEGOS ----
+  const filterBtns = document.querySelectorAll('#filter-btns button');
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', function() {
+      filterBtns.forEach(b => { b.classList.remove('filter-active','btn-realm-gold'); b.classList.add('btn-realm-outline'); });
+      this.classList.add('filter-active','btn-realm-gold'); this.classList.remove('btn-realm-outline');
+      const f = this.dataset.filter;
+      let visible = 0;
+      document.querySelectorAll('.game-item').forEach(item => {
+        const show = f === 'all' || item.dataset.cat === f;
+        item.style.display = show ? '' : 'none';
+        if (show) visible++;
+      });
+      document.getElementById('no-results').style.display = visible === 0 ? '' : 'none';
+      tone('click');
+    });
+  });
+
+  // ---- TIMELINE HOVER ----
+  document.querySelectorAll('.tl-node').forEach(node => {
+    node.addEventListener('mouseenter', () => { node.querySelector('.tl-dot').style.transform = 'scale(1.4)'; });
+    node.addEventListener('mouseleave', () => { node.querySelector('.tl-dot').style.transform = 'scale(1)'; });
+  });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto S24 — Envía tu Mensaje al Realm of Triforce</title>
+  <meta name="description" content="Contáctanos en Mayela's Realm of Triforce. Envía sugerencias, colaboraciones o reportes sobre el fan site de Zelda. Respuesta en menos de 48 horas desde EBC Campus Sur, Ciudad de México.">
+  <meta name="keywords" content="contacto Zelda, fan site Zelda contacto, Realm of Triforce, EBC Campus Sur, colaboración Zelda, sugerencias Zelda">
+  <meta name="author" content="Mayela Solorio — EBC Campus Sur S17">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Contacto — Mayela's Realm of Triforce">
+  <meta property="og:description" content="Envía tu mensaje al equipo del Realm of Triforce. Colaboraciones, sugerencias y reportes bienvenidos.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="CSS/estilos3.css">
+  <link rel="stylesheet" href="CSS/estilos4.css">
+</head>
+<body>
+
+  <div id="loading-screen">
+    <div class="ls-triforce">▲</div>
+    <div class="ls-title">THE LEGEND OF ZELDA</div>
+    <div id="ls-slogan">"It's dangerous to go alone... Take this! ⚔"</div>
+  </div>
+
+  <button id="music-btn" title="Kakariko Village — activar/pausar">🎵</button>
+  <div id="navi">🧚</div>
+
+  <!-- WHATSAPP FLOTANTE (número ficticio de México) -->
+  <a href="https://wa.me/525512345678?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Mayela%27s%20Realm%20of%20Triforce"
+     target="_blank" rel="noopener noreferrer"
+     aria-label="Escríbenos por WhatsApp" title="Escríbenos por WhatsApp: +52 55 1234 5678"
+     style="position:fixed; bottom:28px; right:28px; z-index:9999; width:58px; height:58px; border-radius:50%; background:#25D366; display:flex; align-items:center; justify-content:center; box-shadow:0 4px 14px rgba(0,0,0,.45); border:2px solid var(--realm-gold); text-decoration:none;">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true">
+      <path fill="#fff" d="M16.003 3C8.83 3 3 8.83 3 16c0 2.29.6 4.52 1.74 6.49L3 29l6.68-1.75A12.94 12.94 0 0 0 16 29c7.17 0 13-5.83 13-13S23.17 3 16.003 3zm0 23.7c-1.97 0-3.9-.53-5.58-1.53l-.4-.24-3.96 1.04 1.06-3.86-.26-.4A10.66 10.66 0 0 1 5.3 16c0-5.9 4.8-10.7 10.7-10.7S26.7 10.1 26.7 16s-4.8 10.7-10.697 10.7zm5.87-8c-.32-.16-1.9-.94-2.2-1.04-.3-.11-.51-.16-.73.16-.21.32-.84 1.04-1.03 1.26-.19.21-.38.24-.7.08-.32-.16-1.36-.5-2.59-1.6-.96-.85-1.6-1.9-1.79-2.22-.19-.32-.02-.5.14-.66.14-.14.32-.38.48-.56.16-.19.21-.32.32-.54.11-.21.05-.4-.03-.56-.08-.16-.73-1.76-1-2.4-.26-.63-.53-.54-.73-.55h-.62c-.21 0-.56.08-.85.4-.29.32-1.12 1.1-1.12 2.68s1.15 3.11 1.31 3.32c.16.21 2.26 3.45 5.47 4.84.76.33 1.36.53 1.82.68.77.24 1.46.21 2.01.13.61-.09 1.9-.78 2.17-1.53.27-.75.27-1.4.19-1.53-.08-.13-.29-.21-.61-.37z"/>
+    </svg>
+  </a>
+
+  <div id="realm-toast"><strong>⚔ Realm</strong><br><span id="toast-msg"></span></div>
+
+  <nav class="navbar navbar-expand-lg navbar-realm fixed-top" id="mainNavbar">
+    <div class="container">
+      <a class="navbar-brand" href="index-S17.html">⚔ Realm of Triforce</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto gap-2">
+          <li class="nav-item"><a class="nav-link" href="index-S17.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="juegos-S17.html">Juegos</a></li>
+          <li class="nav-item"><a class="nav-link" href="personajes-S17.html">Personajes</a></li>
+          <li class="nav-item"><a class="nav-link" href="guias-S17.html">Guías</a></li>
+          <li class="nav-item"><a class="nav-link" href="comunidad-S17.html">Comunidad</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contacto-S24.html">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero-section">
+    <div class="hero-stars" id="hero-stars"></div>
+    <div class="hero-scan"></div>
+    <div class="hero-vignette"></div>
+    <div class="container position-relative z-1 text-center py-5">
+      <div class="hero-title hero-fade-scale">Envía tu Mensaje</div>
+      <p class="hero-subtitle">Una paloma mensajera de Kakariko transportará tus palabras hasta el Realm</p>
+      <div class="hero-badges mb-4">
+        <span class="realm-badge">📧 Correo</span>
+        <span class="realm-badge">🗺 Ubicación</span>
+        <span class="realm-badge">🕊 Respuesta en 48h</span>
+      </div>
+      <div class="hero-btns d-flex gap-3 flex-wrap justify-content-center">
+        <a href="#formulario" class="btn-realm-gold btn ripple-container" data-sound="sword">📩 Escribir mensaje</a>
+        <a href="#mapa" class="btn-realm-outline btn ripple-container" data-sound="click">🗺 Ver mapa</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- INFO + FORMULARIO -->
+  <section class="section-main" id="formulario">
+    <div class="container">
+      <div class="row g-5">
+        <!-- INFO -->
+        <div class="col-lg-5 reveal">
+          <h2 class="section-title" style="text-align:left;">📬 Información</h2>
+          <p style="color:var(--realm-pale); font-style:italic; margin-bottom:1.5rem;">¿Tienes dudas, sugerencias o quieres colaborar con el Realm? Escríbenos.</p>
+          <div class="d-flex flex-column gap-3">
+            <div class="contact-info-card">
+              <div class="contact-icon">📧</div>
+              <div>
+                <div class="contact-label">Correo del Realm</div>
+                <div class="contact-value">mayela@realmoftriforce.edu.mx</div>
+              </div>
+            </div>
+            <div class="contact-info-card">
+              <div class="contact-icon">🏫</div>
+              <div>
+                <div class="contact-label">Campus</div>
+                <div class="contact-value">EBC Campus Sur · Diseño Web S-17</div>
+              </div>
+            </div>
+            <div class="contact-info-card">
+              <div class="contact-icon">🕐</div>
+              <div>
+                <div class="contact-label">Horario de respuesta</div>
+                <div class="contact-value">Lun – Vie · 9:00 – 18:00 (Tiempo de Hyrule)</div>
+              </div>
+            </div>
+            <div class="contact-info-card">
+              <div class="contact-icon">🗺</div>
+              <div>
+                <div class="contact-label">Ubicación</div>
+                <div class="contact-value">Ciudad de México, Hyrule Sur · 06600</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- FORMULARIO -->
+        <div class="col-lg-7 reveal">
+          <h2 class="section-title" style="text-align:left;">✉ Tu Mensaje</h2>
+          <form id="contact-form" action="https://formspree.io/f/xljngnzz" method="POST" novalidate>
+            <input type="hidden" name="_subject" value="Nuevo mensaje desde Mayela's Realm of Triforce">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="realm-form-label d-block mb-1" for="ct-nombre">🧝 Nombre</label>
+                <input type="text" id="ct-nombre" name="nombre" class="realm-input d-block w-100" placeholder="Link de Kokiri" required>
+              </div>
+              <div class="col-md-6">
+                <label class="realm-form-label d-block mb-1" for="ct-email">📧 Correo</label>
+                <input type="email" id="ct-email" name="email" class="realm-input d-block w-100" placeholder="tu@correo.com" required>
+              </div>
+              <div class="col-12">
+                <label class="realm-form-label d-block mb-1" for="ct-asunto">📋 Asunto</label>
+                <select id="ct-asunto" name="asunto" class="realm-input d-block w-100">
+                  <option value="">— Selecciona un asunto —</option>
+                  <option>🤝 Colaboración o contenido</option>
+                  <option>🐛 Reporte de error en el sitio</option>
+                  <option>💡 Sugerencia de mejora</option>
+                  <option>🎮 Propuesta de guía o artículo</option>
+                  <option>📢 Prensa y medios</option>
+                  <option>❓ Pregunta general</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label class="realm-form-label d-block mb-1" for="ct-msg">💬 Mensaje</label>
+                <textarea id="ct-msg" name="mensaje" class="realm-input d-block w-100" rows="5" placeholder="Escribe tu mensaje aquí..." required style="resize:vertical; min-height:130px;"></textarea>
+              </div>
+              <div class="col-12">
+                <label class="realm-form-label d-flex align-items-center gap-2" style="cursor:pointer; font-weight:normal;">
+                  <input type="checkbox" id="ct-news" name="noticias" value="Sí" style="accent-color:var(--realm-gold); width:16px; height:16px; flex-shrink:0;">
+                  <span style="color:var(--realm-cream); font-size:.88rem;">Quiero recibir noticias del Realm de Triforce 🗺</span>
+                </label>
+              </div>
+              <div class="col-12">
+                <button type="submit" id="ct-submit" class="btn-realm-gold btn w-100 ripple-container" data-sound="sword">🕊 Enviar mensaje</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAPA DE HYRULE + GOOGLE MAPS lado a lado -->
+  <section class="section-alt" id="mapa">
+    <div class="container">
+      <h2 class="section-title reveal">🗺 Mapa de Hyrule</h2>
+      <p class="mb-4 reveal" style="color:var(--realm-pale); font-style:italic;">Ubicaciones clave del reino de Hyrule y nuestra ubicación real</p>
+      <div class="row g-4 reveal">
+        <!-- Imagen del mapa de Hyrule -->
+        <div class="col-lg-6">
+          <img src="imagenes/mapa.jpg" alt="Mapa de Hyrule — Mayela's Realm of Triforce" style="width:100%; height:100%; object-fit:cover; border-radius:12px; border:2px solid var(--realm-mid); display:block;">
+        </div>
+        <!-- Google Maps -->
+        <div class="col-lg-6">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30124.086408790645!2d-99.1985664!3d19.303628800000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85ce00762ad119b7%3A0xaef4ac17d00633e3!2sSears%20Perisur!5e0!3m2!1ses!2smx!4v1796743031807!5m2!1ses!2smx"
+            width="100%" height="100%"
+            style="border:2px solid var(--realm-mid); border-radius:12px; display:block; min-height:340px;"
+            allowfullscreen="" loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============= RESEÑAS (Google Sheets) ============= -->
+  <section class="section-main" id="resenas">
+    <div class="container">
+      <h2 class="section-title reveal">⭐ Reseñas del Realm</h2>
+      <p id="rv-status" class="text-center" style="color:var(--realm-pale); font-style:italic;">Cargando reseñas…</p>
+      <div id="rv-content" hidden>
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <div style="display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;">
+              <span id="rv-avg" style="font-family:'Cinzel',serif; font-size:3rem; font-weight:900; color:var(--realm-gold); line-height:1;">0</span>
+              <span id="rv-stars-sum"></span>
+            </div>
+            <div id="rv-count" style="color:var(--realm-pale); margin:6px 0 18px;"></div>
+            <div id="rv-dist"></div>
+            <div id="rv-cats" style="margin-top:14px;"></div>
+          </div>
+          <div class="col-lg-8">
+            <div id="rv-grid" class="row g-3"></div>
+            <div class="text-center mt-4">
+              <button type="button" id="rv-more" class="btn-realm-outline btn" hidden></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="realm-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-5"><h5>⚔ Realm of Triforce</h5><p style="color:var(--realm-light);font-size:.9rem;">Fan site educativo. Diseño Web · EBC Campus Sur S-17.</p></div>
+        <div class="col-md-3"><h5>Páginas</h5><ul class="list-unstyled" style="font-size:.9rem;line-height:2;"><li><a href="index-S17.html">Inicio</a></li><li><a href="juegos-S17.html">Juegos</a></li><li><a href="personajes-S17.html">Personajes</a></li><li><a href="guias-S17.html">Guías</a></li><li><a href="comunidad-S17.html">Comunidad</a></li></ul></div>
+        <div class="col-md-4"><h5>La Trifuerza</h5><p style="color:var(--realm-light);font-size:.9rem;">Poder · Sabiduría · Valentía</p><div style="font-size:1.6rem;letter-spacing:.3em;color:var(--realm-gold);">▲ ▲▲</div></div>
+      </div>
+      <hr class="realm-divider my-4">
+      <p class="text-center" style="color:var(--realm-light);font-size:.85rem;">Diseñado por Mayela · EBC Campus Sur · S17 · 2024</p>
+    </div>
+  </footer>
+
+  <!-- MODAL GRACIAS + ENCUESTA (redirige a Google Forms) -->
+  <div class="modal fade" id="modalEncuesta" tabindex="-1" aria-labelledby="modalEncuestaLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content realm-modal-content" style="background-color:var(--realm-dark); border:2px solid var(--realm-mid); color:var(--realm-cream);">
+        <div class="modal-header realm-modal-header" style="background-color:var(--realm-green); border-bottom:1px solid var(--realm-mid);">
+          <h5 class="modal-title" id="modalEncuestaLabel" style="font-family:'Cinzel',serif; color:var(--realm-gold);">🕊 ¡Mensaje enviado!</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body" style="padding:24px;">
+          <p class="mb-0">Gracias por escribirnos. ¿Nos regalas <strong style="color:var(--realm-gold);">30 segundos</strong> para una encuesta de satisfacción? Tu opinión aparecerá en la sección de reseñas.</p>
+        </div>
+        <div class="modal-footer" style="border-top:1px solid var(--realm-mid);">
+          <button type="button" class="btn-realm-outline btn btn-sm" data-bs-dismiss="modal">Ahora no</button>
+          <a id="btn-encuesta" href="https://docs.google.com/forms/d/e/1FAIpQLSdcug-IwTNLwvlGnH7hAqbJjN4ZK0HjTYeCpS_3b7qD5XDFXw/viewform?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn-realm-gold btn btn-sm">📝 Responder encuesta →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+  (function(){const ls=document.getElementById('loading-screen'),sl=document.getElementById('ls-slogan');setTimeout(()=>{if(sl)sl.style.opacity='1';},300);setTimeout(()=>{if(ls){ls.style.opacity='0';setTimeout(()=>ls.style.display='none',850);}},2400);})();
+  let bgA=null,isP=false;
+  document.getElementById('music-btn').addEventListener('click',()=>{if(!bgA){bgA=new Audio("music/Ganondorf Boss Battle Ocarina of Time Remake Soundtrack (Best quality).mp3");bgA.loop=true;bgA.volume=0;}if(!isP){bgA.play().then(()=>{fade(bgA,.45,1500);isP=true;}).catch(()=>{});}else{fade(bgA,0,800);setTimeout(()=>{bgA.pause();bgA.currentTime=0;},820);isP=false;}});
+  function fade(a,v,d){const s=30,iv=d/s,sv=a.volume,dv=(v-sv)/s;let st=0;const t=setInterval(()=>{st++;a.volume=Math.max(0,Math.min(1,sv+dv*st));if(st>=s)clearInterval(t);},iv);}
+  const AC=window.AudioContext||window.webkitAudioContext;let ac=null;
+  function tone(type){try{if(!ac)ac=new AC();const o=ac.createOscillator(),g=ac.createGain();o.connect(g);g.connect(ac.destination);o.type=type==='sword'?'sawtooth':'sine';o.frequency.setValueAtTime(type==='sword'?400:600,ac.currentTime);o.frequency.exponentialRampToValueAtTime(type==='sword'?100:300,ac.currentTime+(type==='sword'?.3:.12));g.gain.setValueAtTime(.15,ac.currentTime);g.gain.exponentialRampToValueAtTime(.001,ac.currentTime+(type==='sword'?.3:.15));o.start(ac.currentTime);o.stop(ac.currentTime+(type==='sword'?.3:.15));}catch(e){}}
+  document.querySelectorAll('[data-sound]').forEach(el=>el.addEventListener('click',()=>tone(el.dataset.sound)));
+  document.querySelectorAll('.ripple-container').forEach(b=>{b.addEventListener('click',function(e){const r=document.createElement('span');r.classList.add('ripple');const rc=this.getBoundingClientRect(),sz=Math.max(rc.width,rc.height);r.style.cssText='width:'+sz+'px;height:'+sz+'px;left:'+(e.clientX-rc.left-sz/2)+'px;top:'+(e.clientY-rc.top-sz/2)+'px;';this.appendChild(r);r.addEventListener('animationend',()=>r.remove());});});
+  const obs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target);}});},{threshold:.1});
+  document.querySelectorAll('.reveal,.reveal-left,.reveal-right').forEach(el=>obs.observe(el));
+  window.addEventListener('scroll',()=>document.getElementById('mainNavbar').classList.toggle('scrolled',scrollY>60));
+  function showToast(m){const t=document.getElementById('realm-toast');document.getElementById('toast-msg').textContent=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),3000);}
+  const sc=document.getElementById('hero-stars');if(sc)for(let i=0;i<80;i++){const s=document.createElement('div');s.classList.add('star');s.style.cssText='left:'+Math.random()*100+'%;top:'+Math.random()*100+'%;width:'+(1+Math.random()*2.5)+'px;height:'+(1+Math.random()*2.5)+'px;animation-delay:'+Math.random()*4+'s;animation-duration:'+(2+Math.random()*3)+'s;';sc.appendChild(s);}
+  const navi=document.getElementById('navi');let nx=innerWidth*.8,ny=innerHeight*.3,nvx=(Math.random()-.5)*2,nvy=(Math.random()-.5)*2,ntx=nx,nty=ny,nf=0;
+  function mn(){nf++;if(nf%90===0){ntx=60+Math.random()*(innerWidth-120);nty=80+Math.random()*(innerHeight-160);}nvx+=(ntx-nx)*.012;nvy+=(nty-ny)*.012;nvx*=.94;nvy*=.94;nx+=nvx;ny+=nvy;if(nx<20){nx=20;nvx*=-1;}if(nx>innerWidth-40){nx=innerWidth-40;nvx*=-1;}if(ny<60){ny=60;nvy*=-1;}if(ny>innerHeight-40){ny=innerHeight-40;nvy*=-1;}navi.style.left=nx+'px';navi.style.top=ny+'px';if(nf%4===0){const t=document.createElement('div');t.classList.add('navi-trail');t.style.cssText='left:'+(nx+8)+'px;top:'+(ny+8)+'px;';document.body.appendChild(t);setTimeout(()=>t.remove(),700);}requestAnimationFrame(mn);}
+  navi.style.position='fixed';mn();
+  navi.addEventListener('click',()=>{tone('click');showToast('💬 ¡Hey! ¡Listen!');nvx=(Math.random()-.5)*10;nvy=(Math.random()-.5)*10;});
+  // ---- FORMSPREE + ENCUESTA ----
+  const ENCUESTA_URL='https://docs.google.com/forms/d/e/1FAIpQLSdcug-IwTNLwvlGnH7hAqbJjN4ZK0HjTYeCpS_3b7qD5XDFXw/viewform?usp=sharing';
+  document.getElementById('btn-encuesta').href=ENCUESTA_URL;
+  document.getElementById('btn-encuesta').addEventListener('click',()=>{
+    const m=bootstrap.Modal.getInstance(document.getElementById('modalEncuesta'));
+    if(m) setTimeout(()=>m.hide(),150);
+  });
+
+  // ---- RESEÑAS desde Google Sheets (estilo Airbnb) ----
+  // Hoja vinculada a tu Google Forms. Debe estar compartida como "Cualquier persona con el enlace: Lector"
+  // o publicada en la web (Archivo → Compartir → Publicar en la web → CSV); en ese caso pega aquí el enlace CSV publicado.
+  const SHEET_ID='18Vm_yOa6_TdPoQ-rKvp0DObxB3qLyGyZ0kGXezR1bKo', SHEET_GID='1556937823';
+  // Orden de intento: consulta gviz → exportación CSV. Si publicas la hoja en la web, agrega aquí su enlace CSV al inicio.
+  const REVIEWS_CSV=[
+    'https://docs.google.com/spreadsheets/d/'+SHEET_ID+'/gviz/tq?tqx=out:csv&gid='+SHEET_GID,
+    'https://docs.google.com/spreadsheets/d/'+SHEET_ID+'/export?format=csv&gid='+SHEET_GID
+  ];
+  const REVIEWS_VISIBLE=6, MAX_CHARS=170;
+
+  function parseCSV(t){
+    const rows=[];let row=[],f='',q=false;
+    for(let i=0;i<t.length;i++){
+      const c=t[i];
+      if(q){ if(c==='"'){ if(t[i+1]==='"'){f+='"';i++;} else q=false; } else f+=c; }
+      else if(c==='"') q=true;
+      else if(c===','){row.push(f);f='';}
+      else if(c==='\n'||c==='\r'){ if(c==='\r'&&t[i+1]==='\n')i++; row.push(f);f='';rows.push(row);row=[]; }
+      else f+=c;
+    }
+    if(f!==''||row.length){row.push(f);rows.push(row);}
+    return rows.filter(r=>r.some(x=>x.trim()!==''));
+  }
+  const norm=v=>(v||'').toString().normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().trim();
+  function toRating(v){
+    v=(v||'').toString().trim(); if(!v) return null;
+    const m=v.match(/\d+(?:[.,]\d+)?/);
+    if(m){const n=parseFloat(m[0].replace(',','.'));return (n>=1&&n<=5)?Math.round(n):null;}
+    const t=norm(v);
+    const map=[['excelente',5],['muy bien',4],['muy bueno',4],['muy buena',4],['muy mal',1],['muy malo',1],['muy mala',1],['bien',3],['bueno',3],['buena',3],['regular',2],['mal',1],['malo',1],['mala',1]];
+    for(const [k,n] of map) if(t.startsWith(k)) return n;
+    return null;
+  }
+  function parseDate(v){
+    const m=(v||'').match(/(\d{1,4})[\/-](\d{1,2})[\/-](\d{1,4})/); if(!m) return null;
+    let [_,a,b,c]=m; a=+a;b=+b;c=+c;
+    let d,mo,y;
+    if(a>31){y=a;mo=b;d=c;} else {d=a;mo=b;y=c;}
+    if(mo>12&&d<=12){[d,mo]=[mo,d];}
+    const dt=new Date(y,mo-1,d); return isNaN(dt)?null:dt;
+  }
+  const stars=(n,sz)=>{const w=document.createElement('span');w.setAttribute('aria-label',n+' de 5 estrellas');w.style.cssText='letter-spacing:1px; font-size:'+(sz||'1rem')+';';
+    for(let i=1;i<=5;i++){const s=document.createElement('span');s.textContent='★';s.style.color=i<=Math.round(n)?'var(--realm-gold)':'var(--realm-mid)';w.appendChild(s);}return w;};
+  const el=(tag,css,txt)=>{const e=document.createElement(tag);if(css)e.style.cssText=css;if(txt!=null)e.textContent=txt;return e;};
+
+  function buildCard(r){
+    const card=el('div','background:#101f12; border:1px solid var(--realm-mid); border-radius:12px; padding:18px; height:100%;');
+    const head=el('div','display:flex; align-items:center; gap:12px; margin-bottom:10px;');
+    head.appendChild(el('div','width:42px; height:42px; border-radius:50%; background:var(--realm-green); border:1px solid var(--realm-gold); color:var(--realm-gold); display:flex; align-items:center; justify-content:center; font-size:1.1rem; flex-shrink:0;','▲'));
+    const who=el('div','min-width:0;');
+    who.appendChild(el('div','font-family:Cinzel,serif; color:var(--realm-cream); font-weight:700;','Visitante del Realm'));
+    if(r.date) who.appendChild(el('div','color:var(--realm-pale); font-size:.82rem;',r.date.toLocaleDateString('es-MX',{month:'long',year:'numeric'})));
+    head.appendChild(who); card.appendChild(head);
+    const line=el('div','display:flex; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:8px;');
+    line.appendChild(stars(r.main,'1rem'));
+    if(r.info) line.appendChild(el('span','color:var(--realm-pale); font-size:.8rem;','· Información '+r.info+'/5'));
+    card.appendChild(line);
+    if(r.comment){
+      const p=el('p','color:var(--realm-cream); margin:0; font-size:.93rem; line-height:1.55; overflow-wrap:anywhere;');
+      const full=r.comment, short=full.length>MAX_CHARS?full.slice(0,MAX_CHARS).trimEnd()+'…':full;
+      p.textContent=short; card.appendChild(p);
+      if(full.length>MAX_CHARS){
+        const b=el('button','background:none; border:0; padding:0; margin-top:6px; color:var(--realm-gold); text-decoration:underline; cursor:pointer; font-size:.88rem;','Mostrar más');
+        b.type='button'; let open=false;
+        b.addEventListener('click',()=>{open=!open;p.textContent=open?full:short;b.textContent=open?'Mostrar menos':'Mostrar más';});
+        card.appendChild(b);
+      }
+    }
+    return card;
+  }
+
+  function renderReviews(list){
+    const status=document.getElementById('rv-status'), box=document.getElementById('rv-content');
+    if(!list.length){status.textContent='Aún no hay reseñas. ¡Sé el primero en dejar la tuya!';status.hidden=false;return;}
+    status.hidden=true; box.hidden=false;
+    const n=list.length, avg=list.reduce((a,r)=>a+r.main,0)/n;
+    document.getElementById('rv-avg').textContent=avg.toFixed(1).replace('.',',');
+    document.getElementById('rv-count').textContent=n+(n===1?' reseña':' reseñas');
+    const sum=document.getElementById('rv-stars-sum'); sum.replaceChildren(stars(avg,'1.3rem'));
+    // desglose por estrellas
+    const dist=document.getElementById('rv-dist'); dist.replaceChildren();
+    for(let s=5;s>=1;s--){
+      const c=list.filter(r=>r.main===s).length;
+      const row=el('div','display:flex; align-items:center; gap:10px; margin-bottom:6px; font-size:.88rem; color:var(--realm-cream);');
+      row.appendChild(el('span','width:14px; text-align:right;',String(s)));
+      const track=el('div','flex:1; height:6px; border-radius:3px; background:var(--realm-mid); overflow:hidden;');
+      track.appendChild(el('div','height:100%; background:var(--realm-gold); width:'+Math.round(c/n*100)+'%;'));
+      row.appendChild(track);
+      row.appendChild(el('span','width:24px; color:var(--realm-pale);',String(c)));
+      dist.appendChild(row);
+    }
+    // categorías
+    const cats=document.getElementById('rv-cats'); cats.replaceChildren();
+    const infos=list.filter(r=>r.info);
+    const catRows=[['El sitio',avg]]; if(infos.length) catRows.push(['La información',infos.reduce((a,r)=>a+r.info,0)/infos.length]);
+    catRows.forEach(([name,val])=>{
+      const row=el('div','display:flex; justify-content:space-between; align-items:center; padding:8px 0; border-top:1px solid var(--realm-mid); color:var(--realm-cream); font-size:.92rem;');
+      row.appendChild(el('span','',name));
+      row.appendChild(el('span','color:var(--realm-gold); font-weight:700;','★ '+val.toFixed(1).replace('.',',')));
+      cats.appendChild(row);
+    });
+    // tarjetas
+    const grid=document.getElementById('rv-grid'); grid.replaceChildren();
+    const more=document.getElementById('rv-more'); let showAll=false;
+    const draw=()=>{
+      grid.replaceChildren();
+      (showAll?list:list.slice(0,REVIEWS_VISIBLE)).forEach(r=>{const col=el('div','');col.className='col-md-6';col.appendChild(buildCard(r));grid.appendChild(col);});
+      if(list.length>REVIEWS_VISIBLE){more.hidden=false;more.textContent=showAll?'Mostrar menos reseñas':'Mostrar las '+list.length+' reseñas';}else more.hidden=true;
+    };
+    more.onclick=()=>{showAll=!showAll;draw();};
+    draw();
+  }
+
+  // Lectura por <script> (JSONP de Google): no depende de CORS, así que también funciona abriendo el archivo desde el disco.
+  function loadRowsJsonp(){
+    return new Promise((resolve,reject)=>{
+      const cb='__rvCb'+Date.now();
+      const sc=document.createElement('script');
+      const done=()=>{clearTimeout(tm);delete window[cb];sc.remove();};
+      const tm=setTimeout(()=>{done();reject(new Error('tiempo agotado'));},10000);
+      window[cb]=(resp)=>{
+        done();
+        if(!resp||resp.status==='error'||!resp.table){reject(new Error('Google respondió con error (¿hoja no pública?)'));return;}
+        const val=c=>{
+          if(!c||c.v==null) return '';
+          if(typeof c.v==='string'&&c.v.startsWith('Date(')){
+            const p=c.v.slice(5,-1).split(',').map(Number);
+            const z=n=>String(n).padStart(2,'0');
+            return z(p[2])+'/'+z(p[1]+1)+'/'+p[0]+' '+z(p[3]||0)+':'+z(p[4]||0)+':'+z(p[5]||0);
+          }
+          return String(c.v);
+        };
+        let head=resp.table.cols.map(c=>c.label||'');
+        let body=resp.table.rows.map(r=>(r.c||[]).map(val));
+        if(head.every(x=>!x)&&body.length){head=body[0];body=body.slice(1);}
+        resolve([head,...body]);
+      };
+      sc.onerror=()=>{done();reject(new Error('no se pudo cargar el script de Google'));};
+      sc.src='https://docs.google.com/spreadsheets/d/'+SHEET_ID+'/gviz/tq?gid='+SHEET_GID+'&tqx=out:json;responseHandler:'+cb;
+      document.head.appendChild(sc);
+    });
+  }
+  async function loadRowsCsv(){
+    for(const u of REVIEWS_CSV){
+      try{
+        const res=await fetch(u);
+        if(!res.ok){console.warn('Reseñas: HTTP',res.status,u);continue;}
+        const t=await res.text();
+        if(!t||/^\s*<(!doctype|html)/i.test(t)){console.warn('Reseñas: la hoja devolvió una página de inicio de sesión (no es pública)',u);continue;}
+        return parseCSV(t);
+      }catch(e){console.warn('Reseñas: bloqueado por el navegador (CORS o file://)',u,e);}
+    }
+    throw new Error('sin acceso por CSV');
+  }
+
+  async function loadReviews(){
+    const status=document.getElementById('rv-status');
+    try{
+      let rows;
+      try{ rows=await loadRowsJsonp(); }
+      catch(e1){ console.warn('Reseñas: JSONP falló →',e1.message); rows=await loadRowsCsv(); }
+      if(rows.length<2){renderReviews([]);return;}
+      const h=rows[0].map(norm);
+      const idx=(...keys)=>h.findIndex(x=>keys.some(k=>x.includes(k)));
+      const iDate=idx('marca'), iSite=idx('te parecio'), iInfo=idx('calificarias','informacion'), iCom=idx('comentario');
+      const list=rows.slice(1).map(r=>{
+        const site=toRating(r[iSite]), info=toRating(r[iInfo]);
+        return {main:site??info, info:site!=null?info:null, comment:(r[iCom]||'').trim(), date:parseDate(r[iDate]), ts:r[iDate]};
+      }).filter(r=>r.main!=null).sort((a,b)=>(b.date||0)-(a.date||0));
+      renderReviews(list);
+    }catch(err){
+      console.error('Reseñas:',err);
+      status.textContent='No se pudieron cargar las reseñas en este momento.';status.hidden=false;
+    }
+  }
+  loadReviews();
+  document.getElementById('contact-form').addEventListener('submit',async function(e){
+    e.preventDefault();
+    const form=this;
+    const nombre=document.getElementById('ct-nombre').value.trim();
+    const email=document.getElementById('ct-email').value.trim();
+    const msg=document.getElementById('ct-msg').value.trim();
+    if(!nombre||!email||!msg){showToast('⚠ Completa nombre, correo y mensaje');return;}
+    if(!form.checkValidity()){showToast('⚠ Revisa que el correo sea válido');return;}
+    const btn=document.getElementById('ct-submit');
+    const txt=btn.textContent;
+    btn.disabled=true;btn.textContent='⏳ Enviando...';
+    try{
+      const r=await fetch(form.action,{method:'POST',body:new FormData(form),headers:{'Accept':'application/json'}});
+      if(r.ok){
+        tone('sword');
+        form.reset();
+        bootstrap.Modal.getOrCreateInstance(document.getElementById('modalEncuesta')).show();
+      }else{
+        showToast('⚠ No se pudo enviar. Intenta de nuevo.');
+      }
+    }catch(err){
+      showToast('⚠ Error de conexión. Intenta de nuevo.');
+    }finally{
+      btn.disabled=false;btn.textContent=txt;
+    }
+  });
+  </script>
+</body>
+</html>
